@@ -24,6 +24,7 @@ Estado: **web publicada** en https://web-ibil.pages.dev (Cloudflare Pages, se ac
 
 - Publicar las 3 noticias en borrador del 15/10: premio Juan Blake Briones, gala de Diaconía, conferencia misionera de Galicia («publica la noticia X»).
 - Revisión del pastor de los textos doctrinales y de «Nosotros» (siguen siendo borrador hasta que él diga).
+- **Preguntas frecuentes de «Qué creemos»** (rama `preguntas-que-creemos`, 25/10/2026, BORRADOR): 8 respuestas cortas en `src/nosotros/que-creemos.njk` (secta, testigos de Jehová, la Virgen María, Iglesia católica, «bautista», el culto, Navidad). Revisar sobre todo: María (no se le reza ni se le da culto; cita literal de Lucas 1:38), la comparación con la Iglesia católica, la frase sobre los testigos de Jehová, «familia de iglesias» en «bautista» y las citas literales RV60 (Lucas 1:38 y Mateo 1:21). Cuando el pastor dé el visto bueno, quitar el comentario `<!-- BORRADOR: revisar pastor -->` y fusionar en `main`.
 - Mejora futura: Google Workspace para entidades sin ánimo de lucro (gratis; correo con dominio propio y contrato de datos).
 
 ## Lo que hace Claude solo (en la nube, con los créditos; hasta el 05/11/2026)
