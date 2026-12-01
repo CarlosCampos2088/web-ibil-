@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T22:50",
+ "generado": "2026-12-01T23:50",
  "sermones": [
   {
    "video_id": "sbhOs2dZxs4",
@@ -1556,6 +1556,12 @@
    "texto": "Historia de IBIL, iglesia evangélica en Logroño: agenda",
    "id": "semana-20261130-agenda",
    "imagen": "/img/diario/semana-20261130-agenda.webp"
+  },
+  {
+   "fecha": "2026-12-01",
+   "texto": "Historia de IBIL, iglesia evangélica en Logroño: discipulado",
+   "id": "semana-20261130-discipulado",
+   "imagen": "/img/diario/semana-20261130-discipulado.webp"
   },
   {
    "fecha": "2026-11-30",
