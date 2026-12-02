@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T00:50",
+ "generado": "2026-12-03T00:50",
  "sermones": [
   {
    "video_id": "sbhOs2dZxs4",
@@ -1115,6 +1115,22 @@
  ],
  "shorts": [
   {
+   "video_id": "VHSBUHo0T9U",
+   "fecha": "2026-09-13",
+   "publicado": "2026-12-03",
+   "predicador": "Marcus Benicio",
+   "sermon": "El espejo",
+   "titulo": "Libres para decirnos no a nosotros mismos"
+  },
+  {
+   "video_id": "ZHGC4CWRRPk",
+   "fecha": "2026-09-06",
+   "publicado": "2026-12-03",
+   "predicador": "Felipe Albacete",
+   "sermon": "Las apariencias engañan",
+   "titulo": "Primero disparo y luego pinto la diana"
+  },
+  {
    "video_id": "TGjEdPdvZDI",
    "fecha": "2025-07-06",
    "publicado": "2026-11-28",
@@ -1577,31 +1593,9 @@
    "predicador": "Johny Ochoa",
    "sermon": "Pilares de la familia cristiana",
    "titulo": "Que tus hijos se enamoren de Dios"
-  },
-  {
-   "video_id": "HJxBZnJHnjc",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-30",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "El cuerpo se cuida solo"
-  },
-  {
-   "video_id": "_lvYRfgozhg",
-   "fecha": "2025-06-01",
-   "publicado": "2026-10-29",
-   "predicador": "Carlos Campos",
-   "sermon": "Llamados a la verdad",
-   "titulo": "Sobre alas de águila"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-02",
-   "hora": "19:00",
-   "nombre": "Discipulado: El gran banquete",
-   "detalle": "Mateo 22:1-14"
-  },
   {
    "fecha": "2026-12-05",
    "hora": "18:00",
