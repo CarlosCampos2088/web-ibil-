@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T22:50",
+ "generado": "2026-12-04T00:50",
  "sermones": [
   {
    "video_id": "sbhOs2dZxs4",
@@ -1115,6 +1115,22 @@
  ],
  "shorts": [
   {
+   "video_id": "YDyrbjP8USM",
+   "fecha": "2026-08-30",
+   "publicado": "2026-12-04",
+   "predicador": "Carlos Lamus",
+   "sermon": "El encargo de David a Salomón",
+   "titulo": "La carrera de relevos"
+  },
+  {
+   "video_id": "gZvU5a1u80g",
+   "fecha": "2026-08-16",
+   "publicado": "2026-12-04",
+   "predicador": "Felipe Albacete",
+   "sermon": "Aún no es el fin",
+   "titulo": "Perdió al 80 % de su iglesia y abrió las puertas"
+  },
+  {
    "video_id": "VHSBUHo0T9U",
    "fecha": "2026-09-13",
    "publicado": "2026-12-03",
@@ -1577,22 +1593,6 @@
    "predicador": "Felipe Albacete",
    "sermon": "Columna y baluarte de la verdad",
    "titulo": "El enemigo se mete en casa"
-  },
-  {
-   "video_id": "pgIs-ZbFXYI",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-31",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "No estás solo"
-  },
-  {
-   "video_id": "ic70CST6Ap0",
-   "fecha": "2025-05-25",
-   "publicado": "2026-10-30",
-   "predicador": "Johny Ochoa",
-   "sermon": "Pilares de la familia cristiana",
-   "titulo": "Que tus hijos se enamoren de Dios"
   }
  ],
  "agenda": [
