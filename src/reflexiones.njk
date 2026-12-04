@@ -4,6 +4,8 @@ titulo: "Reflexión del mes"
 intro: "Una vez al mes, un texto más largo: una reflexión, el resumen de una serie de predicaciones o un anuncio importante."
 descripcion: "Reflexiones mensuales de IBIL, iglesia evangélica bautista en Logroño."
 permalink: /reflexiones/
+eleventyComputed:
+  noindex: "{{ 'si' if not reflexiones.length }}"
 ---
 <section class="seccion">
   <div class="contenedor" style="max-width: 48rem">

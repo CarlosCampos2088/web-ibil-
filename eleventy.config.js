@@ -73,7 +73,9 @@ export default function (eleventyConfig) {
       if (data.borrador) continue; // los borradores (p. ej. noticias propuestas por la rutina) no se publican
       items.push({ ...data, slug: f.replace(/\.md$/, ""), cuerpo: md.render(content) });
     }
-    return items.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+    // La fecha llega como Date (gray-matter): se ordena por su valor ISO, no por el texto en inglés.
+    const clave = (x) => (x.fecha instanceof Date ? x.fecha.toISOString() : String(x.fecha || "")) + x.slug;
+    return items.sort((a, b) => clave(b).localeCompare(clave(a)));
   }
   eleventyConfig.addGlobalData("predicaciones", () => leerCarpeta("contenido/predicaciones"));
   eleventyConfig.addGlobalData("reflexiones", () => leerCarpeta("contenido/reflexiones"));
