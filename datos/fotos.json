@@ -307,6 +307,66 @@
       "archivo": "collage-portada.jpg",
       "alt": "Cuatro momentos de un domingo en IBIL: la congregación de pie, una Biblia abierta, un joven orando y hermanas cantando",
       "pos": "50% 50%"
+    },
+    "congregacion-color": {
+      "archivo": "2026-10-11-DSC02003.JPG",
+      "alt": "La congregación de IBIL de pie durante el culto, con la predicadora al fondo",
+      "pos": "50% 45%"
+    },
+    "congregacion-color-2": {
+      "archivo": "2026-10-11-DSC02012.JPG",
+      "alt": "Hermanos de pie escuchando durante el culto del domingo",
+      "pos": "50% 45%"
+    },
+    "sala-llegada": {
+      "archivo": "2026-10-11-DSC01989.JPG",
+      "alt": "La sala de IBIL mientras llega la gente antes del culto",
+      "pos": "50% 55%"
+    },
+    "adoracion-color": {
+      "archivo": "2026-10-04-DSC01729.JPG",
+      "alt": "Hermanas de la iglesia durante la adoración",
+      "pos": "50% 35%"
+    },
+    "alabanza-color": {
+      "archivo": "2026-10-04-DSC01732.JPG",
+      "alt": "Dos hermanas dirigiendo la alabanza",
+      "pos": "50% 40%"
+    },
+    "matrimonio-ora": {
+      "archivo": "2026-10-11-DSC01978.JPG",
+      "alt": "Un matrimonio mayor ora con la Biblia en las manos",
+      "pos": "50% 40%"
+    },
+    "jovenes-leen": {
+      "archivo": "2026-10-11-DSC01981.JPG",
+      "alt": "Jóvenes de pie siguiendo la lectura de la Biblia",
+      "pos": "50% 35%"
+    },
+    "leen-juntos": {
+      "archivo": "2026-10-18-DSC02481.JPG",
+      "alt": "Dos hermanos leen juntos la Biblia durante el culto",
+      "pos": "50% 40%"
+    },
+    "biblia-en-mano": {
+      "archivo": "2026-10-18-DSC02486.JPG",
+      "alt": "Una Biblia abierta en la mano durante la lectura",
+      "pos": "50% 50%"
+    },
+    "manos-biblia-bn": {
+      "archivo": "2026-10-18-DSC02494.JPG",
+      "alt": "Manos que sujetan una Biblia, en blanco y negro",
+      "pos": "50% 50%"
+    },
+    "alabanza-trio-bn": {
+      "archivo": "2026-10-18-DSC02534.JPG",
+      "alt": "El grupo de alabanza canta, en blanco y negro",
+      "pos": "50% 35%"
+    },
+    "hermana-ora": {
+      "archivo": "2026-10-11-DSC01984.JPG",
+      "alt": "Una hermana ora con los ojos cerrados",
+      "pos": "50% 30%"
     }
   }
 }
