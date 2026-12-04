@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T22:50",
+ "generado": "2026-12-05T00:50",
  "sermones": [
   {
    "video_id": "sbhOs2dZxs4",
@@ -1115,6 +1115,22 @@
  ],
  "shorts": [
   {
+   "video_id": "t3GPwMGzLjs",
+   "fecha": "2026-07-26",
+   "publicado": "2026-12-05",
+   "predicador": "Felipe Albacete",
+   "sermon": "Propósito - misión en acción",
+   "titulo": "No te trajo aquí para ser un obeso espiritual"
+  },
+  {
+   "video_id": "qwftwsW0QBI",
+   "fecha": "2026-05-31",
+   "publicado": "2026-12-05",
+   "predicador": "Carlos Lamus",
+   "sermon": "La fe en medio del silencio",
+   "titulo": "Sí o sí llegaré hasta su presencia"
+  },
+  {
    "video_id": "YDyrbjP8USM",
    "fecha": "2026-08-30",
    "publicado": "2026-12-04",
@@ -1577,22 +1593,6 @@
    "predicador": "Carlos Campos",
    "sermon": "Servid a Jehová con integridad y verdad",
    "titulo": "Dios no pide hombres perfectos"
-  },
-  {
-   "video_id": "AIVd0YkfULo",
-   "fecha": "2024-10-06",
-   "publicado": "2026-11-01",
-   "predicador": "Felipe Albacete",
-   "sermon": "Dios en medio de la crisis",
-   "titulo": "La crisis, el despertador de Dios"
-  },
-  {
-   "video_id": "kp3TTBPOE3w",
-   "fecha": "2025-05-18",
-   "publicado": "2026-10-31",
-   "predicador": "Felipe Albacete",
-   "sermon": "Columna y baluarte de la verdad",
-   "titulo": "El enemigo se mete en casa"
   }
  ],
  "agenda": [
