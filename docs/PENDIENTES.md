@@ -33,9 +33,9 @@ La web está publicada en https://www.iglesiabautistalogrono.com, en Cloudflare 
 7. La ficha de Google como propietario, las reseñas y los directorios ya están hechos (Carlos, 05/12).
 
 ## Ideas para Claude, cuando Carlos diga
-- Página «Navidad en IBIL» con la cantata del 20/12 y los cultos de diciembre; conviene antes del 12/12.
 - Revisión de calidad completa en el móvil: velocidad, accesibilidad y enlaces.
-- Borrar las ramas ya fusionadas: fotos-favoritas, mejoras-noche, preguntas-que-creemos y sermon-texto-1018.
+- Hecho (05/12): borradas las ramas fusionadas fotos-favoritas, mejoras-noche, preguntas-que-creemos y sermon-texto-1018.
+- Descartado por Carlos (05/12): no se hacen páginas de Navidad.
 
 ## Reglas que no cambian
 - Contraseñas y claves las teclea Carlos; nunca en el chat ni en el código.
