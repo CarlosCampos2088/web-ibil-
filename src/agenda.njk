@@ -22,6 +22,9 @@ permalink: /agenda/
       {% else %}
       <p style="margin-top: var(--s-4)">No hay fechas especiales anunciadas ahora mismo. Las reuniones de cada semana siguen igual.</p>
       {% endif %}
+      {% if iglesia.calendarioGoogle.publico %}
+      <p style="margin-top: var(--s-5)"><strong>Añade nuestras actividades a tu calendario</strong> y se actualizarán solas: <a href="{{ iglesia.calendarioGoogle.suscribirGoogle }}" rel="noopener">Google Calendar</a> · <a href="{{ iglesia.calendarioGoogle.suscribirIcal }}">iPhone u Outlook</a></p>
+      {% endif %}
     </div>
     <div>
       <h2>Cada semana</h2>

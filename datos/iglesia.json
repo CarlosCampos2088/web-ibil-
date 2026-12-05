@@ -147,10 +147,12 @@
     "Correo de la ficha de Google Maps (para enlazar la web nueva)"
   ],
   "calendarioGoogle": {
-    "id": "2b81d06caaf7045c1570a08c9cafacb676308ebf6067971c039713cb6d94a87e@group.calendar.google.com",
-    "nombre": "IBIL (Actividades IBIL)",
-    "publico": false,
-    "nota": "Hacerlo publico desde Google Calendar (ajustes del calendario > Permisos de acceso > Hacer disponible publicamente). Despues, el exportador podra leer el iCal."
+    "id": "3bf4ff3b731d6f6fa7a3fd46d8db4ebe29ce00b78d734615e48c0614b4851b0c@group.calendar.google.com",
+    "nombre": "IBIL · Actividades",
+    "publico": true,
+    "suscribirGoogle": "https://calendar.google.com/calendar/r?cid=3bf4ff3b731d6f6fa7a3fd46d8db4ebe29ce00b78d734615e48c0614b4851b0c%40group.calendar.google.com",
+    "suscribirIcal": "webcal://calendar.google.com/calendar/ical/3bf4ff3b731d6f6fa7a3fd46d8db4ebe29ce00b78d734615e48c0614b4851b0c%40group.calendar.google.com/public/basic.ics",
+    "nota": "Público con todos los detalles desde el 05/12/2026. Lo mantiene la sesión «IBIL · Redes y avisos». En la web solo enlaces para suscribirse (nunca insertado: cookies de terceros); la agenda sigue saliendo de agenda_iglesia.json."
   },
   "fundacion": {
     "fecha": "2024-03",
