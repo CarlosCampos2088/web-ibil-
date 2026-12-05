@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T04:42",
+ "generado": "2026-12-05T13:12",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1007,6 +1007,14 @@
  ],
  "shorts": [
   {
+   "video_id": "t3GPwMGzLjs",
+   "fecha": "2026-07-26",
+   "publicado": "2026-12-05",
+   "predicador": "Felipe Albacete",
+   "sermon": "Propósito - misión en acción",
+   "titulo": "No te trajo aquí para ser un obeso espiritual"
+  },
+  {
    "video_id": "YDyrbjP8USM",
    "fecha": "2026-08-30",
    "publicado": "2026-12-04",
@@ -1477,34 +1485,10 @@
    "predicador": "Carlos Campos",
    "sermon": "Salvos por fe",
    "titulo": "Quejarse a Dios o de Dios"
-  },
-  {
-   "video_id": "BNpDalMMGGI",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-25",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "Se equivoca el que trabaja"
   }
  ],
  "privados": [
-  "3pbry2YR33w",
-  "AIVd0YkfULo",
-  "M1FYTqJ7Ah0",
-  "NLiwNLts_xU",
-  "_0uPQYiQBcs",
-  "_lvYRfgozhg",
-  "eVoTdanreyY",
-  "eW48ABK5n7o",
-  "gul6VDLOgCk",
-  "hh1aMicKndU",
-  "ic70CST6Ap0",
-  "j9IZ17J_PZ4",
-  "kp3TTBPOE3w",
-  "l_3NiSXsuIw",
-  "qwftwsW0QBI",
-  "sbhOs2dZxs4",
-  "t3GPwMGzLjs"
+  "qwftwsW0QBI"
  ],
  "agenda": [
   {
