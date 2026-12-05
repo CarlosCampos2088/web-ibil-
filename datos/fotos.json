@@ -489,6 +489,11 @@
       "archivo": "fav-hermano-escucha-bn.jpg",
       "alt": "Un hermano escucha de pie durante el culto, en blanco y negro",
       "pos": "50% 35%"
+    },
+    "ora-pulpito": {
+      "archivo": "fav-ora-pulpito.jpg",
+      "alt": "Un hermano ora desde el atril con los ojos cerrados, en blanco y negro",
+      "pos": "50% 30%"
     }
   }
 }
