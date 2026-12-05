@@ -187,3 +187,7 @@
 }
 
 .video__alternativa { margin-top: var(--s-2); font-size: var(--t-xs); color: var(--pizarra); }
+
+/* Mapa estático en «Cómo llegar» (imagen propia, sin terceros) */
+.mapa { display: block; margin: var(--s-2) 0 var(--s-3); }
+.mapa img { display: block; width: 100%; height: auto; border: 1px solid var(--hueso); }
