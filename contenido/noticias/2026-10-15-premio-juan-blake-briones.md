@@ -4,7 +4,6 @@ fecha: 2026-10-15
 ambito: "España"
 resumen: "La organización Decisión reconoce más de cincuenta años de servicio de un evangelista muy ligado a las iglesias bautistas."
 enlace: "https://protestantedigital.com/espana/72607/jose-luis-briones-premio-juan-blake-por-su-trayectoria-en-la-evangelizacion-en-espana"
-borrador: true
 ---
 
 La organización evangélica Decisión ha elegido a José Luis Briones para el Premio Juan Blake de este año. El premio reconoce a creyentes que anuncian el evangelio en España con constancia y valentía. Su lema es Isaías 6:8: «Heme aquí, envíame a mí».

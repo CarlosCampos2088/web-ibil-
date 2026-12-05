@@ -4,7 +4,6 @@ fecha: 2026-10-15
 ambito: "España"
 resumen: "Más de 200 personas escucharon en Marín historias de misioneros en Croacia, el norte de África y el Camino de Santiago."
 enlace: "https://protestantedigital.com/espana/72577/marin-acogio-una-conferencia-misionera-con-testimonios-y-desafios-al-evangelismo-y-la-mision-para-toda-la-iglesia"
-borrador: true
 ---
 
 Las Asambleas de Hermanos de Galicia organizaron a finales de septiembre una jornada misionera en Marín (Pontevedra). Acudieron más de 200 personas. Hacía veinte años que no se celebraba un encuentro así en la zona.

@@ -4,7 +4,6 @@ fecha: 2026-10-15
 ambito: "España"
 resumen: "En su IV Gala Solidaria, la red evangélica de acción social premió, entre otros, a la Primera Iglesia Bautista de Madrid."
 enlace: "https://ferede.es/estuvimos-en-la-iv-gala-solidaria-de-diaconia/"
-borrador: true
 ---
 
 Diaconía es la red de acción social de las iglesias evangélicas de España. El 1 de octubre celebró en Madrid su IV Gala Solidaria, con cerca de cien personas y la presencia de FEREDE.
