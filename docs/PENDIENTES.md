@@ -1,42 +1,35 @@
-# Pendientes de la web IBIL (18/10/2026)
+# Estado y pendientes de la web IBIL (05/12/2026)
 
-Estado: **web publicada** en https://web-ibil.pages.dev (Cloudflare Pages, se actualiza sola con cada cambio subido a GitHub `CarlosCampos2088/web-ibil-`, rama `main`). Ese enlace se puede enviar a cualquiera.
+La web está publicada en https://www.iglesiabautistalogrono.com, en Cloudflare Pages. Cada push a `main` en GitHub (`CarlosCampos2088/web-ibil-`) la reconstruye en uno o dos minutos.
 
-## Hecho el 17-18/10/2026
-- Web en https://www.iglesiabautistalogrono.com y sin www (Cloudflare Pages, certificado activo). Nameservers de GoDaddy cambiados a Cloudflare (kim / piotr).
-- Formulario de contacto funcionando: Resend con dominio verificado (DKIM, rsend, send en Cloudflare, sin proxy); variables RESEND_API_KEY (secreto), CONTACTO_DESTINO y CONTACTO_REMITENTE en Producción.
-- Sin «diezmos» en ningún texto.
+## Cómo se actualiza sola
+- **Tarea horaria «IEBIL actualizar web»** (a los :50). Ejecuta `scripts/exportar_feed.py` y sube sermones, shorts y piezas diarias.
+  - El exportador consulta oEmbed y oculta los vídeos privados o borrados en YouTube. La lista queda en `privados` de `datos/feed.json`.
+  - Las predicaciones de esos vídeos tampoco salen, por el filtro de `eleventy.config.js`.
+- **Mensajes diarios**: sesión «IBIL · Mensajes diarios para la web», abierta el 05/12/2026. Carlos pega ahí los mensajes del WhatsApp y esa sesión los corrige y publica en `contenido/reflexion-diaria/`. Sustituye al bot de Telegram, que queda por cancelar en la sesión «IBIL · Redes y vídeos».
+- **Noticias**: rutina quincenal, los días 1 y 15 a las 18:00. Desde el 05/12/2026 publica directamente, sin borrador, por decisión de Carlos.
 
-## Lo que hace Carlos (en el PC, con Claude al lado)
+## Decisiones (05/12/2026)
+- Sermones: solo sinopsis más el vídeo de YouTube; nunca el texto completo reescrito. Lo que pueda confundir se omite, por indicación del pastor.
+- Las preguntas frecuentes de «Qué creemos» están aprobadas y publicadas, con documentación del pastor en Drive.
+- El ministerio juvenil está reactivado y se reúne una vez al mes.
+- Los 15 vídeos con el audio flojo se borraron de YouTube (Carlos, 05/12). Entre ellos estaba el sermón del 01/11, que se retiró de la web. En `cola_youtube.json` quedan en estado «borrado».
+- No hay grabación de los sermones del 8, 15, 22 y 29/11. No es un fallo.
+- Fotos:
+  - Las favoritas de Carlos están en Drive «20 IBIL/60 Multimedia/Fotos Iglesia/01 Favoritas».
+  - Sin pies de foto con nombres.
+  - DSC02544 es Carlos (no es Gabriel Pérez) y ya está publicada.
+- Mapa: imagen estática de OpenStreetMap; nunca un mapa de Google incrustado.
+- Cantata del 20/12: descrita con sencillez (himnos y canciones).
 
-1. **Dominio con ñ** (`iglesiabautistalogroño.com`): añadirlo en Cloudflare y redirigir al principal. Opcional: Email Routing `contacto@` hacia el Gmail.
-
-2. **Google.**
-   - Search Console: añadir la propiedad del dominio (verificación por DNS en Cloudflare) y enviar `https://www.iglesiabautistalogrono.com/sitemap.xml`.
-   - Google Cloud (app IEBIL Publicador): actualizar el enlace de la política de privacidad a `https://www.iglesiabautistalogrono.com/privacidad/`.
-   - Ficha de Google Maps de la iglesia: poner la web nueva.
-
-3. **Tarea programada del PC**: que después de publicar en YouTube/Meta ejecute `scripts\publicar_web.cmd` (exporta sermones y shorts, hace commit y push). Claude la monta cuando Carlos esté en el PC.
-
-4. **Calendario Google «IBIL»** público (lo crea Carlos) → Claude lo enlaza en la agenda.
-
-## Lo que decide Carlos (solo decir sí o no)
-
-- Publicar las 3 noticias en borrador del 15/10: premio Juan Blake Briones, gala de Diaconía, conferencia misionera de Galicia («publica la noticia X»).
-- Revisión del pastor de los textos doctrinales y de «Nosotros» (siguen siendo borrador hasta que él diga).
-- **Preguntas frecuentes de «Qué creemos»** (rama `preguntas-que-creemos`, 25/10/2026, BORRADOR): 8 respuestas cortas en `src/nosotros/que-creemos.njk` (secta, testigos de Jehová, la Virgen María, Iglesia católica, «bautista», el culto, Navidad). Revisar sobre todo: María (no se le reza ni se le da culto; cita literal de Lucas 1:38), la comparación con la Iglesia católica, la frase sobre los testigos de Jehová, «familia de iglesias» en «bautista» y las citas literales RV60 (Lucas 1:38 y Mateo 1:21). Cuando el pastor dé el visto bueno, quitar el comentario `<!-- BORRADOR: revisar pastor -->` y fusionar en `main`.
-- Mejora futura: Google Workspace para entidades sin ánimo de lucro (gratis; correo con dominio propio y contrato de datos).
-
-## Lo que hace Claude solo (en la nube, con los créditos; hasta el 05/11/2026)
-
-- Retoques de texto y diseño que vaya pidiendo Carlos.
-- Lighthouse y comprobaciones sobre el dominio definitivo cuando esté conectado.
-- Chat fijo para la reflexión diaria (Carlos pasa los mensajes de los predicadores; Claude crea los archivos).
-- Noticias quincenales: la rutina deja borradores los días 1 y 15.
+## Pendiente de Carlos
+1. **Dominio con ñ**: iglesiabautistalogroño.com (xn--iglesiabautistalogroo-vbc.com) muestra todavía la página de aparcamiento de GoDaddy. Hay que crear en GoDaddy, en «Reenvío», una redirección permanente (301), sin enmascaramiento, a https://www.iglesiabautistalogrono.com. Carlos lo deja para otro día.
+2. **Search Console**: confirmar si está dado de alta y enviar `/sitemap.xml`.
+3. La ficha de Google como propietario, las reseñas y los directorios ya están hechos (Carlos, 05/12).
 
 ## Reglas que no cambian
-
 - Contraseñas y claves las teclea Carlos; nunca en el chat ni en el código.
-- Nada de Gabriel Pérez. Sin direcciones de hogares. Sin comprar dominios.
-- Codex CLI solo para tareas de código locales que Claude le encargue y revise.
-- Decisión 17/10/2026: en la web no se habla de «diezmos»; la iglesia se sostiene con ofrendas dadas con libertad.
+- Nada de Gabriel Pérez. Sin direcciones de hogares. Sin comprar dominios. Nunca «diezmos».
+- Sin cookies y sin banner de cookies. Nada de terceros antes del consentimiento.
+- La rama `quitar-hombres-de-valor` no se toca.
+- Relevo por contexto (CLAUDE.md global): al cerrar un lote o al pasar de unos 200.000 tokens, se actualiza este archivo y se abre una sesión hermana.
