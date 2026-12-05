@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- set tituloCompleto = (titulo + " | " + iglesia.sigla + " Logroño") if titulo else ("Iglesia evangélica bautista en Logroño | " + iglesia.sigla) %}
   <title>{{ tituloCompleto }}</title>
-  <meta name="description" content="{{ descripcion or 'Iglesia Bautista Internacional de Logroño. Te esperamos el domingo a las 11:30 en Ronda de los Cuarteles, 32.' }}">
+  {%- set descPorDefecto = iglesia.nombre + ". Te esperamos el domingo a las " + iglesia.horarios.domingo[2].hora + " en " + iglesia.direccion.calle + ", " + iglesia.direccion.ciudad + "." %}
+  {%- set descFinal = descripcion or descPorDefecto %}
+  <meta name="description" content="{{ descFinal }}">
   <link rel="canonical" href="https://www.iglesiabautistalogrono.com{{ page.url }}">
   <meta property="og:title" content="{{ tituloCompleto }}">
-  <meta property="og:description" content="{{ descripcion or 'Iglesia Bautista Internacional de Logroño. Te esperamos el domingo a las 11:30.' }}">
-  <meta property="og:image" content="https://www.iglesiabautistalogrono.com/img/og.jpg">
-  <meta property="og:type" content="website">
+  <meta property="og:description" content="{{ descFinal }}">
+  <meta property="og:url" content="https://www.iglesiabautistalogrono.com{{ page.url }}">
+  <meta property="og:image" content="{{ ogImagen or 'https://www.iglesiabautistalogrono.com/img/og.jpg' }}">
+  <meta property="og:site_name" content="{{ iglesia.nombre }}">
+  <meta property="og:type" content="{{ ogTipo or 'website' }}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="es_ES">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32">

@@ -191,3 +191,9 @@
 /* Mapa estático en «Cómo llegar» (imagen propia, sin terceros) */
 .mapa-estatico { display: block; margin: var(--s-2) 0 var(--s-3); }
 .mapa-estatico img { display: block; width: 100%; height: auto; border: 1px solid var(--hueso); }
+
+/* Piezas de redes en «Reflexión diaria» (imágenes propias, sin incrustar redes) */
+.piezas { display: grid; gap: var(--s-4); grid-template-columns: repeat(2, 1fr); list-style: none; padding: 0; }
+@media (min-width: 48rem) { .piezas { grid-template-columns: repeat(4, 1fr); } }
+.piezas img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--hueso); }
+.piezas figcaption { font-size: var(--t-xs); color: var(--pizarra); margin-top: var(--s-2); }

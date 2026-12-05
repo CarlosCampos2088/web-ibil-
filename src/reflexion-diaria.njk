@@ -6,7 +6,7 @@ intro: "Cada día, un pensamiento breve escrito por el pastor y los predicadores
 descripcion: "Reflexión diaria de IBIL, iglesia evangélica bautista en Logroño: un pensamiento breve cada día, con la Biblia en la mano."
 permalink: /reflexion-diaria/
 eleventyComputed:
-  noindex: "{{ 'si' if not reflexionesDiarias.length }}"
+  noindex: "{{ 'si' if not (reflexionesDiarias.length or feed.diario.length) }}"
 ---
 <section class="seccion">
   <div class="contenedor" style="max-width: 48rem">
@@ -27,4 +27,23 @@ eleventyComputed:
     {% endif %}
   </div>
 </section>
+{#- Piezas diarias de redes (versículos y mensajes, sin invitaciones a actos que podrían haber pasado). Se actualizan solas con el exportador. -#}
+{%- set piezas = [] -%}
+{%- for x in feed.diario -%}
+  {%- if x.imagen and ("_PAL_" in x.id or "_EVA_" in x.id or "_COM_" in x.id or "yo-soy-luz" in x.id) and piezas.length < 12 -%}{%- set _p = piezas.push(x) -%}{%- endif -%}
+{%- endfor -%}
+{%- if piezas.length %}
+<section class="seccion seccion--blanco" id="redes">
+  <div class="contenedor">
+    <h2>En nuestras redes</h2>
+    <p class="secundario" style="margin-top: var(--s-2)">Lo que compartimos estos días en Instagram y Facebook: un versículo, una palabra para el día.</p>
+    <ul class="piezas" role="list" style="margin-top: var(--s-5)">
+      {%- for x in piezas %}
+      <li><figure><img src="{{ x.imagen }}" width="720" height="1280" loading="lazy" decoding="async" alt="{{ x.texto }}"><figcaption><time datetime="{{ x.fecha }}">{{ x.fecha | fechaLarga }}</time></figcaption></figure></li>
+      {%- endfor %}
+    </ul>
+    <p style="margin-top: var(--s-5)">Síguenos en <a href="{{ iglesia.redes.instagram if iglesia.redes else iglesia.contacto.instagram }}" rel="noopener">Instagram</a> y <a href="{{ iglesia.redes.facebook if iglesia.redes else iglesia.contacto.facebook }}" rel="noopener">Facebook</a>.</p>
+  </div>
+</section>
+{%- endif %}
 {% include "cta.njk" %}

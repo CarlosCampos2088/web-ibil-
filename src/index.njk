@@ -1,6 +1,7 @@
 ---
 layout: base.njk
-descripcion: "Iglesia Bautista Internacional de Logroño (IBIL), iglesia evangélica bautista con personas de muchos países. Te esperamos el domingo a las 11:30 en Ronda de los Cuarteles, 32. Ven tal como eres."
+eleventyComputed:
+  descripcion: "IBIL, iglesia evangélica bautista en Logroño con gente de muchos países. Culto el domingo a las {{ iglesia.horarios.domingo[2].hora }} en Ronda de los Cuarteles, 32. Ven tal como eres."
 permalink: /
 ---
 {% import "macros.njk" as m %}

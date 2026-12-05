@@ -9,6 +9,8 @@ permalink: "/predicaciones/{{ p.slug }}/"
 eleventyComputed:
   titulo: "{{ p.titulo }}"
   descripcion: "{{ p.pasaje }} · {{ p.predicador }}. {{ p.resumen | truncate(120) }}"
+  ogImagen: "https://i.ytimg.com/vi/{{ p.youtube }}/hqdefault.jpg"
+  ogTipo: "video.other"
 ---
 {% import "macros.njk" as m %}
 <div class="cabecera-pagina">
@@ -39,5 +41,5 @@ eleventyComputed:
 {% include "cta.njk" %}
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoObject","name":{{ p.titulo | dump | safe }},"description":{{ p.resumen | dump | safe }},"uploadDate":"{{ p.fecha | iso }}","embedUrl":"https://www.youtube-nocookie.com/embed/{{ p.youtube }}","thumbnailUrl":"https://www.iglesiabautistalogrono.com/img/fotos/predicacion-pulpito-960.webp","publisher":{"@type":"Organization","name":"{{ iglesia.nombre }}"}}
+{"@context":"https://schema.org","@type":"VideoObject","name":{{ p.titulo | dump | safe }},"description":{{ p.resumen | dump | safe }},"uploadDate":"{{ p.fecha | iso }}","embedUrl":"https://www.youtube-nocookie.com/embed/{{ p.youtube }}","thumbnailUrl":"https://i.ytimg.com/vi/{{ p.youtube }}/hqdefault.jpg","publisher":{"@type":"Organization","name":"{{ iglesia.nombre }}"}}
 </script>
