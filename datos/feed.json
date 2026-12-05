@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:50",
+ "generado": "2026-12-05T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1015,6 +1015,14 @@
    "titulo": "No te trajo aquí para ser un obeso espiritual"
   },
   {
+   "video_id": "qwftwsW0QBI",
+   "fecha": "2026-05-31",
+   "publicado": "2026-12-05",
+   "predicador": "Carlos Lamus",
+   "sermon": "La fe en medio del silencio",
+   "titulo": "Sí o sí llegaré hasta su presencia"
+  },
+  {
    "video_id": "YDyrbjP8USM",
    "fecha": "2026-08-30",
    "publicado": "2026-12-04",
@@ -1477,19 +1485,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Una familia que levanta",
    "titulo": "Carga compartida o carga propia"
-  },
-  {
-   "video_id": "l73jEEA1jQQ",
-   "fecha": "2025-08-10",
-   "publicado": "2026-10-25",
-   "predicador": "Carlos Campos",
-   "sermon": "Salvos por fe",
-   "titulo": "Quejarse a Dios o de Dios"
   }
  ],
- "privados": [
-  "qwftwsW0QBI"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-05",
