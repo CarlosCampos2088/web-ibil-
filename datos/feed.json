@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T22:50",
+ "generado": "2026-12-06T00:56",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1487,13 +1487,10 @@
    "titulo": "Carga compartida o carga propia"
   }
  ],
- "privados": [],
+ "privados": [
+  "pFlKktt_iW8"
+ ],
  "agenda": [
-  {
-   "fecha": "2026-12-05",
-   "hora": "18:00",
-   "nombre": "Años Dorados"
-  },
   {
    "fecha": "2026-12-09",
    "hora": "19:00",
