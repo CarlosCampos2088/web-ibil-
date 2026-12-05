@@ -1,6 +1,6 @@
 {
   "congregacion-culto": {
-    "clave": "1791647253919.893|null|null",
+    "clave": "1792233751303.5344|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -15,7 +15,7 @@
     }
   },
   "congregacion-espaldas": {
-    "clave": "1791644111006.5476|null|null",
+    "clave": "1792233751240.2654|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -34,7 +34,7 @@
     }
   },
   "sala-culto": {
-    "clave": "1791647255505.0508|null|null",
+    "clave": "1792233751338.727|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -53,7 +53,7 @@
     }
   },
   "predicacion-pulpito": {
-    "clave": "1791647256401.2212|null|null",
+    "clave": "1792233751771.0752|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -72,7 +72,7 @@
     }
   },
   "predicador-biblia": {
-    "clave": "1791644110963.755|null|null",
+    "clave": "1792233751113.858|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -91,7 +91,7 @@
     }
   },
   "predicadora": {
-    "clave": "1791644110996.9893|null|null",
+    "clave": "1792233751204.57|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -110,7 +110,7 @@
     }
   },
   "pastor-predica": {
-    "clave": "1791644111019.3552|null|null",
+    "clave": "1792233751267.632|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -129,7 +129,7 @@
     }
   },
   "biblia-abierta": {
-    "clave": "1791644110973.8687|null|null",
+    "clave": "1792233751149.792|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -148,7 +148,7 @@
     }
   },
   "biblia-manos": {
-    "clave": "1791647255586.5588|null|null",
+    "clave": "1792233751345.245|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -167,7 +167,7 @@
     }
   },
   "biblia-bn": {
-    "clave": "1791647253851.0266|null|null",
+    "clave": "1792233751290.593|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -182,7 +182,7 @@
     }
   },
   "cantando": {
-    "clave": "1791647253950.84|null|null",
+    "clave": "1792233751334.1052|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -197,7 +197,7 @@
     }
   },
   "alabanza": {
-    "clave": "1791647256148.7356|null|null",
+    "clave": "1792233751571.2766|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -216,7 +216,7 @@
     }
   },
   "cantantes": {
-    "clave": "1791647256186.8325|null|null",
+    "clave": "1792233751604.0156|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -235,7 +235,7 @@
     }
   },
   "oracion-grupo": {
-    "clave": "1791647256112.7676|[0,0,0.83,1]|null",
+    "clave": "1792233751546.7446|[0,0,0.83,1]|null",
     "ancho": 4980,
     "alto": 4000,
     "medidas": {
@@ -254,7 +254,7 @@
     }
   },
   "oracion-hombre": {
-    "clave": "1791647255478.861|null|null",
+    "clave": "1792233751127.8833|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -269,7 +269,7 @@
     }
   },
   "oracion-bn": {
-    "clave": "1791647255886.2239|null|null",
+    "clave": "1792233751366.5642|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -288,7 +288,7 @@
     }
   },
   "saludo": {
-    "clave": "1791647254383.1948|null|null",
+    "clave": "1792233751337.1052|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -303,7 +303,7 @@
     }
   },
   "mano-alzada": {
-    "clave": "1791647254852.5945|null|null",
+    "clave": "1792233750974.7803|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -318,7 +318,7 @@
     }
   },
   "pastores": {
-    "clave": "1791647253887.2864|null|null",
+    "clave": "1792233751296.662|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -333,7 +333,7 @@
     }
   },
   "jovenes": {
-    "clave": "1791647255611.6116|null|null",
+    "clave": "1792233751346.2468|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -352,7 +352,7 @@
     }
   },
   "leyendo": {
-    "clave": "1791647255448.2632|null|null",
+    "clave": "1792233751087.5544|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -367,7 +367,7 @@
     }
   },
   "conversando": {
-    "clave": "1791647255743.4243|null|null",
+    "clave": "1792233751355.265|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -386,7 +386,7 @@
     }
   },
   "predicador-mayor": {
-    "clave": "1791647254918.931|null|null",
+    "clave": "1792233751022.3125|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -401,7 +401,7 @@
     }
   },
   "joven-escucha": {
-    "clave": "1791647254886.3303|null|null",
+    "clave": "1792233751013.2996|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -416,7 +416,7 @@
     }
   },
   "ninos-actuacion": {
-    "clave": "1791647256036.9783|null|null",
+    "clave": "1792233751483.5725|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -435,7 +435,7 @@
     }
   },
   "familia": {
-    "clave": "1791647256303.368|null|null",
+    "clave": "1792233751706.6897|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -454,7 +454,7 @@
     }
   },
   "culto-de-pie": {
-    "clave": "1791807722347.36|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752512.443|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -473,7 +473,7 @@
     }
   },
   "culto-de-pie-2": {
-    "clave": "1791807721377.478|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752571.039|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -492,7 +492,7 @@
     }
   },
   "sala-luminosa": {
-    "clave": "1791807715546.2488|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752429.401|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -511,7 +511,7 @@
     }
   },
   "biblia-subrayada": {
-    "clave": "1791807698694.4272|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752093.433|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -530,7 +530,7 @@
     }
   },
   "jovenes-biblia": {
-    "clave": "1791807712854.4941|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233751823.9548|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -549,7 +549,7 @@
     }
   },
   "familia-lee": {
-    "clave": "1791807718072.9624|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233751905.6455|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -568,7 +568,7 @@
     }
   },
   "mayores-leen": {
-    "clave": "1791807705687.8994|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233751932.1707|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -587,7 +587,7 @@
     }
   },
   "oracion-de-pie": {
-    "clave": "1791807706332.1997|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752323.8613|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -606,7 +606,7 @@
     }
   },
   "oracion-mayores": {
-    "clave": "1791807713560.5613|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752271.6138|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -625,7 +625,7 @@
     }
   },
   "hermano-biblia": {
-    "clave": "1791807720358.4934|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752457.1555|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -644,7 +644,7 @@
     }
   },
   "predicador-joven": {
-    "clave": "1791807703048.0552|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752645.3762|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -663,7 +663,7 @@
     }
   },
   "predicador-joven-2": {
-    "clave": "1791807702408.6084|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752594.6316|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -682,7 +682,7 @@
     }
   },
   "hermana-lee": {
-    "clave": "1791807710003.9534|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752485.4553|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -701,7 +701,7 @@
     }
   },
   "guitarra": {
-    "clave": "1791807714861.509|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233751795.7273|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -720,7 +720,7 @@
     }
   },
   "lector-biblia": {
-    "clave": "1791807707749.2158|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233751959.5793|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -739,7 +739,7 @@
     }
   },
   "joven-ora": {
-    "clave": "1791807698060.6257|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
+    "clave": "1792233752142.6885|null|{\"brillo\":1.06,\"contraste\":1.08,\"saturacion\":0.92}",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -758,7 +758,7 @@
     }
   },
   "collage-portada": {
-    "clave": "1791996755720|null|null",
+    "clave": "1792233752747.6384|null|null",
     "ancho": 2400,
     "alto": 1000,
     "medidas": {
@@ -773,6 +773,670 @@
       "1600": {
         "width": 1600,
         "height": 667
+      }
+    }
+  },
+  "congregacion-color": {
+    "clave": "1791745631391|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "congregacion-color-2": {
+    "clave": "1791745628001|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "sala-llegada": {
+    "clave": "1791745604371|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "adoracion-color": {
+    "clave": "1791646776973|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "alabanza-color": {
+    "clave": "1791646780282|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "matrimonio-ora": {
+    "clave": "1791745592916|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "jovenes-leen": {
+    "clave": "1791745558148|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "leen-juntos": {
+    "clave": "1792337968983|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "biblia-en-mano": {
+    "clave": "1792337985248|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "manos-biblia-bn": {
+    "clave": "1792338070450|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "alabanza-trio-bn": {
+    "clave": "1792338125013|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "hermana-ora": {
+    "clave": "1791745621389|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "claudia-preside": {
+    "clave": "1796428510311|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "pastor-mano-alzada": {
+    "clave": "1796428487495|null|null",
+    "ancho": 1350,
+    "alto": 1350,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 480
+      },
+      "960": {
+        "width": 960,
+        "height": 960
+      }
+    }
+  },
+  "santa-cena": {
+    "clave": "1796428523745|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "santa-cena-2": {
+    "clave": "1796428556615|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "cena-pan-copas": {
+    "clave": "1795387052655|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "cena-bandeja": {
+    "clave": "1795387156951|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "hermano-jose-vera": {
+    "clave": "1796428604745|null|null",
+    "ancho": 1350,
+    "alto": 1350,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 480
+      },
+      "960": {
+        "width": 960,
+        "height": 960
+      }
+    }
+  },
+  "profesor-julio": {
+    "clave": "1796428588305|null|null",
+    "ancho": 1350,
+    "alto": 1350,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 480
+      },
+      "960": {
+        "width": 960,
+        "height": 960
+      }
+    }
+  },
+  "hermanas-culto": {
+    "clave": "1796428541887|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "joven-alabanza": {
+    "clave": "1796428568193|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "biblia-marcador": {
+    "clave": "1796428623797|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "biblia-primer-plano": {
+    "clave": "1796428655766|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "hermano-lee-cuadros": {
+    "clave": "1795387268727|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "lectura-pulpito": {
+    "clave": "1792337965004|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "hermana-de-pie": {
+    "clave": "1791745617858|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "biblia-regazo": {
+    "clave": "1791745523466|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "hermana-lee-pie": {
+    "clave": "1791745637966|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "ofrenda": {
+    "clave": "1791645217854|null|null",
+    "ancho": 1350,
+    "alto": 1350,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 480
+      },
+      "960": {
+        "width": 960,
+        "height": 960
+      }
+    }
+  },
+  "jovenes-leen-2": {
+    "clave": "1791645217876|null|null",
+    "ancho": 1350,
+    "alto": 1350,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 480
+      },
+      "960": {
+        "width": 960,
+        "height": 960
+      }
+    }
+  },
+  "oracion-bn-2": {
+    "clave": "1791646015131|null|null",
+    "ancho": 2048,
+    "alto": 1365,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1066
+      }
+    }
+  },
+  "pastor-predica-2": {
+    "clave": "1791242413790|null|null",
+    "ancho": 4000,
+    "alto": 6000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 720
+      },
+      "960": {
+        "width": 960,
+        "height": 1440
+      },
+      "1600": {
+        "width": 1600,
+        "height": 2400
+      }
+    }
+  },
+  "biblia-lectura": {
+    "clave": "1791242413895|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "biblia-rosa": {
+    "clave": "1791242413946|null|null",
+    "ancho": 6000,
+    "alto": 4000,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1067
+      }
+    }
+  },
+  "hermano-escucha-bn": {
+    "clave": "1791646006749|null|null",
+    "ancho": 2048,
+    "alto": 1365,
+    "medidas": {
+      "480": {
+        "width": 480,
+        "height": 320
+      },
+      "960": {
+        "width": 960,
+        "height": 640
+      },
+      "1600": {
+        "width": 1600,
+        "height": 1066
       }
     }
   }

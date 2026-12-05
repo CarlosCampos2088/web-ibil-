@@ -367,6 +367,128 @@
       "archivo": "2026-10-11-DSC01984.JPG",
       "alt": "Una hermana ora con los ojos cerrados",
       "pos": "50% 30%"
+    },
+    "claudia-preside": {
+      "archivo": "fav-claudia-preside.jpg",
+      "alt": "Claudia Jaramillo preside el culto del domingo desde el atril",
+      "pos": "50% 35%"
+    },
+    "pastor-mano-alzada": {
+      "archivo": "fav-pastor-mano-alzada.png",
+      "alt": "El pastor Felipe Albacete levanta la mano durante la predicación",
+      "pos": "50% 25%"
+    },
+    "santa-cena": {
+      "archivo": "fav-santa-cena.jpg",
+      "alt": "Una bandeja con las copas de la Cena del Señor, en blanco y negro",
+      "pos": "50% 50%"
+    },
+    "santa-cena-2": {
+      "archivo": "fav-santa-cena-2.jpg",
+      "alt": "Una hermana toma la copa de la Cena del Señor",
+      "pos": "50% 50%"
+    },
+    "cena-pan-copas": {
+      "archivo": "fav-cena-pan-copas.jpg",
+      "alt": "El pan y las copas preparados para la Cena del Señor",
+      "pos": "50% 50%"
+    },
+    "cena-bandeja": {
+      "archivo": "fav-cena-bandeja.jpg",
+      "alt": "Una hermana sostiene la bandeja de la Cena del Señor",
+      "pos": "50% 50%"
+    },
+    "hermano-jose-vera": {
+      "archivo": "fav-hermano-jose-vera.png",
+      "alt": "El hermano José Vera predica desde el púlpito",
+      "pos": "50% 30%"
+    },
+    "profesor-julio": {
+      "archivo": "fav-profesor-julio.png",
+      "alt": "El profesor Julio enseña con el micrófono en la mano",
+      "pos": "50% 30%"
+    },
+    "hermanas-culto": {
+      "archivo": "fav-hermanas-culto.jpg",
+      "alt": "Dos hermanas durante el culto, en blanco y negro",
+      "pos": "50% 30%"
+    },
+    "joven-alabanza": {
+      "archivo": "fav-joven-alabanza.jpg",
+      "alt": "Una joven canta con los ojos cerrados, en blanco y negro",
+      "pos": "50% 30%",
+      "menores": true,
+      "autorizada": true
+    },
+    "biblia-marcador": {
+      "archivo": "fav-biblia-marcador.jpg",
+      "alt": "Una mano subraya un versículo de la Biblia con un marcador",
+      "pos": "50% 50%"
+    },
+    "biblia-primer-plano": {
+      "archivo": "fav-biblia-primer-plano.jpg",
+      "alt": "Primer plano de las páginas de una Biblia",
+      "pos": "50% 40%"
+    },
+    "hermano-lee-cuadros": {
+      "archivo": "fav-hermano-lee-cuadros.jpg",
+      "alt": "Un hermano lee su Biblia de pie durante el culto",
+      "pos": "50% 35%"
+    },
+    "lectura-pulpito": {
+      "archivo": "fav-lectura-pulpito.jpg",
+      "alt": "Un hermano lee la Escritura desde el atril",
+      "pos": "50% 35%"
+    },
+    "hermana-de-pie": {
+      "archivo": "fav-hermana-de-pie.jpg",
+      "alt": "Una hermana ora de pie con los ojos cerrados",
+      "pos": "50% 30%"
+    },
+    "biblia-regazo": {
+      "archivo": "fav-biblia-regazo.jpg",
+      "alt": "Una Biblia abierta sobre las rodillas durante el culto",
+      "pos": "50% 50%"
+    },
+    "hermana-lee-pie": {
+      "archivo": "fav-hermana-lee-pie.jpg",
+      "alt": "Una hermana lee la Biblia de pie",
+      "pos": "50% 35%"
+    },
+    "ofrenda": {
+      "archivo": "fav-ofrenda.png",
+      "alt": "Hermanas pasan la bandeja durante el culto",
+      "pos": "50% 35%"
+    },
+    "jovenes-leen-2": {
+      "archivo": "fav-jovenes-leen-2.png",
+      "alt": "Jóvenes siguen la lectura bíblica de pie",
+      "pos": "50% 40%"
+    },
+    "oracion-bn-2": {
+      "archivo": "fav-oracion-bn-2.jpg",
+      "alt": "Un hermano sostiene su Biblia durante la oración, en blanco y negro",
+      "pos": "50% 50%"
+    },
+    "pastor-predica-2": {
+      "archivo": "fav-pastor-predica-2.jpg",
+      "alt": "El pastor Felipe Albacete predica desde el atril",
+      "pos": "50% 35%"
+    },
+    "biblia-lectura": {
+      "archivo": "fav-biblia-lectura.jpg",
+      "alt": "Un hermano sostiene una Biblia durante la reunión",
+      "pos": "50% 60%"
+    },
+    "biblia-rosa": {
+      "archivo": "fav-biblia-rosa.jpg",
+      "alt": "Una Biblia abierta en las manos de un hermano mayor",
+      "pos": "50% 50%"
+    },
+    "hermano-escucha-bn": {
+      "archivo": "fav-hermano-escucha-bn.jpg",
+      "alt": "Un hermano escucha de pie durante el culto, en blanco y negro",
+      "pos": "50% 35%"
     }
   }
 }
