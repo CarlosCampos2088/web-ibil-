@@ -23,6 +23,9 @@ La web está publicada en https://www.iglesiabautistalogrono.com, en Cloudflare 
 - Cantata del 20/12: descrita con sencillez (himnos y canciones).
 - Calendario público «IBIL · Actividades» (lo mantiene la sesión de Redes y avisos). Desde el 05/12 la web enlaza a la suscripción en /agenda/ y no lo inserta. Las invitaciones automáticas están desactivadas. La agenda sigue saliendo de agenda_iglesia.json.
 
+- Bloqueos de LaLiga (05/12): en horas de partido, los operadores españoles bloquean las IP de Cloudflare y la web no abre en España (unas 45 h al mes: sábados y domingos por la tarde y algún miércoles; nunca el domingo por la mañana). Carlos decide quedarse en Cloudflare: ninguna alternativa gratis se libra. Si la web «no abre», mirar antes https://hayahora.futbol.
+- Revisión de calidad en móvil (05/12): entre 99 y 100 en las cuatro categorías de PageSpeed y ningún enlace roto.
+
 ## Pendiente de Carlos
 1. **Dominio con ñ**: iglesiabautistalogroño.com (xn--iglesiabautistalogroo-vbc.com) muestra todavía la página de aparcamiento de GoDaddy. Hay que crear en GoDaddy, en «Reenvío», una redirección permanente (301), sin enmascaramiento, a https://www.iglesiabautistalogrono.com. Carlos lo deja para otro día.
 2. **Search Console**: confirmar si está dado de alta y enviar `/sitemap.xml`.
@@ -33,7 +36,7 @@ La web está publicada en https://www.iglesiabautistalogrono.com, en Cloudflare 
 7. La ficha de Google como propietario, las reseñas y los directorios ya están hechos (Carlos, 05/12).
 
 ## Ideas para Claude, cuando Carlos diga
-- Revisión de calidad completa en el móvil: velocidad, accesibilidad y enlaces.
+- Opcional: subir a 24 px de alto los enlaces legales del pie (ahora 22 px; ya cumplen la norma por el espacio que tienen alrededor).
 - Hecho (05/12): borradas las ramas fusionadas fotos-favoritas, mejoras-noche, preguntas-que-creemos y sermon-texto-1018.
 - Descartado por Carlos (05/12): no se hacen páginas de Navidad.
 
