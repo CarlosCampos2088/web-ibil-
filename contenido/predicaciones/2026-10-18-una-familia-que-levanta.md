@@ -40,7 +40,6 @@ La iglesia no es un club de gente perfecta: es una familia que, cuando uno cae, 
 
 ## La predicación, por escrito
 
-<!-- BORRADOR: revisar Carlos (y el pastor el apartado «Restaurar no es esconder») -->
 
 ### Las tormentas pequeñas
 
@@ -194,7 +193,7 @@ Si miramos estos diez versículos con perspectiva, los cinco primeros hablan de 
 
 Ojo, el versículo dice «restauradle». No dice que le alcahueteemos ni que le escondamos su pecado. Hay faltas y temas que requieren tratamiento pastoral de alto nivel, porque una cosa es restaurar y otra cosa es el ejemplo en la iglesia. Los requisitos para ser diácono y para ser pastor son muy rigurosos.
 
-Pablo escribió «alguna falta», y hay faltas de distinto calado. Que el hermano se airó o gritó, por ejemplo: quizás necesita un tiempo para meditar sobre lo que hizo, y evidentemente Dios levanta y Dios cambia. Pero si el hermano cayó en fornicación, hasta ahí llegó su diaconado.
+Pablo escribió «alguna falta», y hay faltas de distinto calado. Que el hermano se airó o gritó, por ejemplo: quizás necesita un tiempo para meditar sobre lo que hizo, y evidentemente Dios levanta y Dios cambia.
 
 Lo digo para que aprendamos a diferenciar: restaurar no es esconder. Restaurar es acompañar. Restaurar es aconsejar. Restaurar es orar con y orar por. Restaurar es llevar las cargas los unos por los otros.
 
