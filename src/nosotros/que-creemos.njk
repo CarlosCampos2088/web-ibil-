@@ -50,7 +50,7 @@ permalink: /nosotros/que-creemos/
       <details><summary>El juicio y destino eternos</summary><div class="faq__cuerpo"><p>Creemos que, según las Escrituras, Cristo regresará a la tierra de una manera imprevista, personal y visible en gloria y que, seguidamente, habrá un juicio final.</p></div></details>
     </div>
 
-    <h3 style="margin-top: var(--s-7); margin-bottom: var(--s-3)">Principios bautistas</h3>
+    <h3 id="principios-bautistas" style="margin-top: var(--s-7); margin-bottom: var(--s-3)">Principios bautistas</h3>
     <p class="texto secundario" style="margin-bottom: var(--s-4)">Los principios son la aplicación práctica de las doctrinas. Están en estrecha relación con las doctrinas que los inspiran y definen el carácter espiritual, teológico y eclesiológico de las iglesias que los sostienen.</p>
     <div class="faq">
       <details><summary>Soberanía de Jesucristo</summary><div class="faq__cuerpo"><p>Afirmamos que Cristo está en medio de su Iglesia como su Señor. Como cabeza de la iglesia, la capacita y equipa para una misión y ministerio integral, y garantiza su libertad. Nuestra autoridad final es Jesucristo, tal como se revela en las Escrituras y entre su pueblo por medio del Espíritu Santo.</p></div></details>
@@ -71,4 +71,70 @@ permalink: /nosotros/que-creemos/
     <p style="margin-top: var(--s-6)">¿Quieres entender qué significa todo esto para ti? <a href="/conoce-a-jesus/">Conoce a Jesús</a>.</p>
   </div>
 </section>
+
+<!-- BORRADOR: revisar pastor -->
+{#- Preguntas frecuentes. Cada respuesta se escribe una sola vez y sirve para la página y para el JSON-LD (FAQPage).
+    Horarios, WhatsApp, afiliaciones y la fecha de Navidad salen de datos/iglesia.json y datos/agenda.json, nunca a mano. -#}
+{%- set culto = iglesia.horarios.domingo[2] -%}
+{%- set ninos = iglesia.horarios.domingo[3] -%}
+{%- set navidades = [] -%}
+{%- for a in agendaProxima -%}{%- if a.nombre.indexOf("Navidad") != -1 -%}{%- set _n = navidades.push(a) -%}{%- endif -%}{%- endfor -%}
+
+{%- set r1 -%}
+<p>Es una iglesia cristiana que pone en el centro el evangelio, es decir, la buena noticia de Jesucristo: Dios perdona y da vida nueva a quien se arrepiente y pone su fe en Él. De ahí viene el nombre. En España también se nos llama protestantes. Tenemos la Biblia como norma suprema de fe y práctica, creemos que la salvación es un regalo de Dios por gracia, que se recibe por la fe en Cristo y no por nuestras obras (Efesios 2:8-9), y entendemos la iglesia como una comunidad de creyentes. Si quieres verlo de cerca, <a href="/eres-nuevo/">así es un domingo con nosotros</a>.</p>
+{%- endset -%}
+
+{%- set r2 -%}
+<p>No. Somos una iglesia cristiana de confesión histórica: creemos en un solo Dios, Padre, Hijo y Espíritu Santo, y en Jesucristo como Salvador y Señor, igual que millones de cristianos en todo el mundo. Todo sale de la Biblia y puedes comprobarlo tú mismo (Hechos 17:11). {{ iglesia.sigla }} forma parte de la {% for af in iglesia.afiliaciones %}{% if af.sigla == "UEBE" %}<a href="{{ af.url }}" rel="noopener">{{ af.nombre }} ({{ af.sigla }})</a>{% endif %}{% endfor %} y, a través de ella, de la {% for af in iglesia.afiliaciones %}{% if af.sigla == "FEREDE" %}<a href="{{ af.url }}" rel="noopener">{{ af.nombre }} ({{ af.sigla }})</a>{% endif %}{% endfor %}, que representa a las iglesias evangélicas ante el Estado. Las puertas están abiertas: puedes venir sin dejar tus datos, nadie te obliga a nada y no pedimos dinero a los visitantes. <a href="/eres-nuevo/">Ven a conocernos</a>.</p>
+{%- endset -%}
+
+{%- set r3 -%}
+<p>No. Los testigos de Jehová son un grupo religioso distinto, sin relación con nuestra iglesia. Respetamos a cada persona y su libertad de conciencia, pero la diferencia de fondo está en quién es Dios y quién es Jesús. Creemos en un solo Dios en tres personas: el Padre, el Hijo y el Espíritu Santo (Mateo 28:19; 2 Corintios 13:14). Creemos que Jesucristo es plenamente Dios y plenamente hombre (Juan 1:1, 14; Tito 2:13), y que el Espíritu Santo es Dios y es una persona, no una fuerza (Hechos 5:3-4). Si quieres hablarlo con calma, <a href="/eres-nuevo/">ven un domingo</a> y pregunta lo que quieras.</p>
+{%- endset -%}
+
+{%- set r4 -%}
+<p>La respetamos y la honramos como la madre de Jesús. Creemos lo que dice la Biblia: que Jesús fue concebido por el Espíritu Santo y nació de la virgen María (Isaías 7:14; Mateo 1:18-25). Fue una mujer de fe que respondió a Dios: «He aquí la sierva del Señor; hágase conmigo conforme a tu palabra» (Lucas 1:38). No le rezamos ni le damos culto, porque la adoración es solo para Dios (Mateo 4:10) y Jesucristo es el único mediador entre Dios y los hombres (1 Timoteo 2:5). Por eso oramos directamente a Dios, por medio de Jesucristo. <a href="/eres-nuevo/">Ven y pregúntanos</a> lo que quieras.</p>
+{%- endset -%}
+
+{%- set r5 -%}
+<p>Las diferencias principales están en la autoridad, la salvación y la mediación, y te las contamos con respeto. Para nosotros, la Biblia es la norma suprema de fe y práctica. La salvación es un regalo de Dios por gracia, que se recibe por la fe en Cristo y no por nuestras obras (Efesios 2:8-9). Jesucristo es el único mediador (1 Timoteo 2:5): todo creyente puede acercarse a Dios directamente (Hebreos 4:14-16). Bautizamos solo a quien ya cree, y en la Cena del Señor el pan y el fruto de la vid son símbolos del sacrificio de Cristo, hecho una sola vez. Si vienes de una familia católica, <a href="/eres-nuevo/">eres bienvenido</a>.</p>
+{%- endset -%}
+
+{%- set r6 -%}
+<p>Es el nombre de una familia de iglesias evangélicas que comparte unos principios concretos. El más conocido es el bautismo: solo bautizamos a quien ya ha creído en Jesucristo y lo pide por sí mismo, y lo hacemos por inmersión, porque «bautizar» viene de una palabra griega que significa «sumergir» (Mateo 3:13-17; Hechos 8:36-39). Por eso no bautizamos a bebés. El bautismo no salva: es un testimonio público de fe y de obediencia. Otros principios son la autoridad de la Biblia, el sacerdocio de todos los creyentes y la autonomía de cada iglesia local, que gobiernan sus propios miembros. Los tienes todos en los <a href="#principios-bautistas">principios bautistas</a>.</p>
+{%- endset -%}
+
+{%- set r7 -%}
+<p>El {{ culto.nombre | lower }} es los domingos a las {{ culto.hora }}. {{ culto.detalle }}</p>
+<p>Si es tu primera vez, ven como te sientas cómodo. Si nos avisas por <a href="{{ iglesia.contacto.whatsappVisita }}" rel="noopener">WhatsApp ({{ iglesia.contacto.whatsapp }})</a>, alguien te esperará en la puerta; si no, ven igual. Los niños de hasta 12 años tienen su propia clase a las {{ ninos.hora }}, durante la predicación; el primer día puedes acompañarlos. Si ese día hay Cena del Señor, puedes quedarte en tu sitio. El resto, en <a href="/eres-nuevo/">¿Eres nuevo?</a></p>
+{%- endset -%}
+
+{%- set r8 -%}
+<p>Sí. En Navidad recordamos con alegría el nacimiento de Jesús, el Hijo de Dios hecho hombre, que vino a salvarnos: «llamarás su nombre JESÚS, porque él salvará a su pueblo de sus pecados» (Mateo 1:21). El que nació en Belén es el mismo Jesús que murió y resucitó. Por eso la iglesia prepara una cantata y un culto de Navidad, abiertos a todos, y es una buena ocasión para venir por primera vez. {% if navidades.length %}{% set nav = navidades[0] %}Este año será el {{ nav.fecha | fechaLarga }} a las {{ nav.hora }}.{% else %}La fecha se anuncia en la <a href="/agenda/">agenda</a>.{% endif %} <a href="/eres-nuevo/">Te esperamos</a>.</p>
+{%- endset -%}
+
+{%- set preguntas = [
+  { p: "¿Qué es una iglesia evangélica?", r: r1 },
+  { p: "¿Es una secta la iglesia evangélica?", r: r2 },
+  { p: "¿Son lo mismo que los testigos de Jehová?", r: r3 },
+  { p: "¿Qué creen sobre la Virgen María?", r: r4 },
+  { p: "¿Qué diferencia hay con la Iglesia católica?", r: r5 },
+  { p: "¿Qué significa «bautista»?", r: r6 },
+  { p: "¿Cómo es un culto? ¿Qué hago si es mi primera vez?", r: r7 },
+  { p: "¿Celebran la Navidad?", r: r8 }
+] %}
+<section class="seccion" id="preguntas">
+  <div class="contenedor">
+    <h2>Preguntas frecuentes</h2>
+    <p class="texto" style="margin-bottom: var(--s-5)">Respuestas cortas a lo que más nos preguntan. Si te queda alguna duda, escríbenos o pregúntala en persona un domingo.</p>
+    <div class="faq">
+      {%- for q in preguntas %}
+      <details><summary>{{ q.p }}</summary><div class="faq__cuerpo">{{ q.r | safe }}</div></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for q in preguntas %}{"@type":"Question","name":{{ q.p | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ q.r | striptags | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>
 {% include "cta.njk" %}
