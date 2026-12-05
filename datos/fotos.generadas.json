@@ -235,7 +235,7 @@
     }
   },
   "oracion-grupo": {
-    "clave": "1792233751546.7446|[0,0,0.83,1]|null",
+    "clave": "1796429696254.9731|[0,0,0.83,1]|null",
     "ancho": 4980,
     "alto": 4000,
     "medidas": {
@@ -834,7 +834,7 @@
     }
   },
   "adoracion-color": {
-    "clave": "1791646776973|null|null",
+    "clave": "1796429696254.9731|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1005,7 +1005,7 @@
     }
   },
   "claudia-preside": {
-    "clave": "1796428510311|null|null",
+    "clave": "1796429694413.376|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1024,7 +1024,7 @@
     }
   },
   "pastor-mano-alzada": {
-    "clave": "1796428487495|null|null",
+    "clave": "1796429694670.0364|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -1039,7 +1039,7 @@
     }
   },
   "santa-cena": {
-    "clave": "1796428523745|null|null",
+    "clave": "1796429694773.2976|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1058,7 +1058,7 @@
     }
   },
   "santa-cena-2": {
-    "clave": "1796428556615|null|null",
+    "clave": "1796429694735.4343|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1077,7 +1077,7 @@
     }
   },
   "cena-pan-copas": {
-    "clave": "1795387052655|null|null",
+    "clave": "1796429694382.5913|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1096,7 +1096,7 @@
     }
   },
   "cena-bandeja": {
-    "clave": "1795387156951|null|null",
+    "clave": "1796429694350.4526|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1115,7 +1115,7 @@
     }
   },
   "hermano-jose-vera": {
-    "clave": "1796428604745|null|null",
+    "clave": "1796429694534.9834|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -1130,7 +1130,7 @@
     }
   },
   "profesor-julio": {
-    "clave": "1796428588305|null|null",
+    "clave": "1796429694708.5935|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -1145,7 +1145,7 @@
     }
   },
   "hermanas-culto": {
-    "clave": "1796428541887|null|null",
+    "clave": "1796429694520.9985|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1164,7 +1164,7 @@
     }
   },
   "joven-alabanza": {
-    "clave": "1796428568193|null|null",
+    "clave": "1796429694609.38|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1183,7 +1183,7 @@
     }
   },
   "biblia-marcador": {
-    "clave": "1796428623797|null|null",
+    "clave": "1796429694194.267|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1202,7 +1202,7 @@
     }
   },
   "biblia-primer-plano": {
-    "clave": "1796428655766|null|null",
+    "clave": "1796429694237.5757|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1221,7 +1221,7 @@
     }
   },
   "hermano-lee-cuadros": {
-    "clave": "1795387268727|null|null",
+    "clave": "1796429694569.3955|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1240,7 +1240,7 @@
     }
   },
   "lectura-pulpito": {
-    "clave": "1792337965004|null|null",
+    "clave": "1796429694648.6365|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1259,7 +1259,7 @@
     }
   },
   "hermana-de-pie": {
-    "clave": "1791745617858|null|null",
+    "clave": "1796429694446.9717|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1278,7 +1278,7 @@
     }
   },
   "biblia-regazo": {
-    "clave": "1791745523466|null|null",
+    "clave": "1796429694266.41|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1297,7 +1297,7 @@
     }
   },
   "hermana-lee-pie": {
-    "clave": "1791745637966|null|null",
+    "clave": "1796429694474.0623|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1316,7 +1316,7 @@
     }
   },
   "ofrenda": {
-    "clave": "1791645217854|null|null",
+    "clave": "1796429694661.8206|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -1331,7 +1331,7 @@
     }
   },
   "jovenes-leen-2": {
-    "clave": "1791645217876|null|null",
+    "clave": "1796429694626.4353|null|null",
     "ancho": 1350,
     "alto": 1350,
     "medidas": {
@@ -1346,7 +1346,7 @@
     }
   },
   "oracion-bn-2": {
-    "clave": "1791646015131|null|null",
+    "clave": "1796429694666.0305|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
@@ -1365,7 +1365,7 @@
     }
   },
   "pastor-predica-2": {
-    "clave": "1791242413790|null|null",
+    "clave": "1796429694699.5818|null|null",
     "ancho": 4000,
     "alto": 6000,
     "medidas": {
@@ -1384,7 +1384,7 @@
     }
   },
   "biblia-lectura": {
-    "clave": "1791242413895|null|null",
+    "clave": "1796429694166.3552|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1403,7 +1403,7 @@
     }
   },
   "biblia-rosa": {
-    "clave": "1791242413946|null|null",
+    "clave": "1796429694300.424|null|null",
     "ancho": 6000,
     "alto": 4000,
     "medidas": {
@@ -1422,7 +1422,7 @@
     }
   },
   "hermano-escucha-bn": {
-    "clave": "1791646006749|null|null",
+    "clave": "1796429694526.969|null|null",
     "ancho": 2048,
     "alto": 1365,
     "medidas": {
