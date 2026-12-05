@@ -77,7 +77,10 @@ export default function (eleventyConfig) {
     const clave = (x) => (x.fecha instanceof Date ? x.fecha.toISOString() : String(x.fecha || "")) + x.slug;
     return items.sort((a, b) => clave(b).localeCompare(clave(a)));
   }
-  eleventyConfig.addGlobalData("predicaciones", () => leerCarpeta("contenido/predicaciones"));
+  eleventyConfig.addGlobalData("predicaciones", async () => {
+    const privados = new Set((await leerJson("datos/feed.json", { privados: [] })()).privados || []);
+    return (await leerCarpeta("contenido/predicaciones")).filter((p) => !privados.has(p.youtube));
+  });
   eleventyConfig.addGlobalData("reflexiones", () => leerCarpeta("contenido/reflexiones"));
   eleventyConfig.addGlobalData("reflexionesDiarias", () => leerCarpeta("contenido/reflexion-diaria"));
   eleventyConfig.addGlobalData("noticias", () => leerCarpeta("contenido/noticias"));

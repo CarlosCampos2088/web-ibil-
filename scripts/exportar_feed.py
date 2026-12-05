@@ -12,7 +12,8 @@ Lo lanza la tarea programada del PC después de publicar en redes. No toca nada 
 Reglas: solo lo que está en estado «hecho»; nada de Gabriel Pérez (veto); nunca se publica quién
 imparte el discipulado.
 """
-import json, re, sys, unicodedata, subprocess
+import json, re, sys, unicodedata, subprocess, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -72,6 +73,19 @@ def leer_publicacion(carpeta):
     return out
 
 
+def no_publico(video_id):
+    """True si YouTube dice que el vídeo es privado, está borrado o no se puede insertar (oEmbed 401/403/404).
+    Si no hay conexión, se da por público para no vaciar la web por un fallo de red."""
+    url = f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={video_id}"
+    try:
+        urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15)
+        return False
+    except urllib.error.HTTPError as e:
+        return e.code in (401, 403, 404)
+    except Exception:
+        return False
+
+
 def main():
     cola_yt = leer(SISTEMA / "cola_youtube.json")
     agenda = leer(SISTEMA / "agenda_iglesia.json")
@@ -104,6 +118,12 @@ def main():
         elif x.get("tipo") == "short":
             shorts.append(dict(video_id=x["video_id"], fecha=info["fecha"], publicado=fecha_pub,
                                predicador=info["predicador"], sermon=info["sermon"], titulo=info["titulo"]))
+    # Vídeos marcados «hecho» pero privados o borrados en YouTube (pasó el 06/12/2026): no se muestran.
+    ids = [s["video_id"] for s in sermones + shorts]
+    with ThreadPoolExecutor(8) as ex:
+        privados = sorted(i for i, malo in zip(ids, ex.map(no_publico, ids)) if malo)
+    sermones = [s for s in sermones if s["video_id"] not in privados]
+    shorts = [s for s in shorts if s["video_id"] not in privados]
     sermones.sort(key=lambda s: s["fecha"], reverse=True)
     shorts.sort(key=lambda s: s["publicado"], reverse=True)
 
@@ -170,7 +190,7 @@ def main():
         diario.append(item)
     diario.sort(key=lambda d: d["fecha"], reverse=True)
 
-    feed = dict(generado=datetime.now().isoformat(timespec="minutes"), sermones=sermones[:60], shorts=shorts[:60],
+    feed = dict(generado=datetime.now().isoformat(timespec="minutes"), sermones=sermones[:60], shorts=shorts[:60], privados=privados,
                 agenda=eventos, diario=diario[:90])
     ruta = RAIZ / "datos" / "feed.json"
     # Si solo cambiaría la hora de «generado», se deja el archivo como está (así no se publica sin motivo).

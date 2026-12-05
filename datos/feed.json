@@ -1,114 +1,6 @@
 {
- "generado": "2026-12-05T00:50",
+ "generado": "2026-12-05T04:42",
  "sermones": [
-  {
-   "video_id": "sbhOs2dZxs4",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-09",
-   "predicador": "Carlos Campos",
-   "titulo": "Él derribó el muro",
-   "pasaje": "Efesios 2:11-22",
-   "resumen": "A Pablo lo apresaron en Jerusalén acusado de meter a un griego, Trófimo, en el templo: un muro separaba a los judíos de los demás pueblos. En Efesios 2:11-22 el Hno. Carlos Campos explica que Cristo derribó ese muro con su sangre. Antes estábamos lejos, sin Cristo, sin esperanza y sin Dios; por la fe en Cristo somos hechos cercanos, familia de Dios y piedras vivas de su templo. Y si derribar el muro le costó la vida a Cristo, nosotros no tenemos derecho a volver a levantarlo.",
-   "capitulos": [
-    {
-     "t": "00:00",
-     "n": "Pablo, preso en Jerusalén (Hechos 21:26-29)"
-    },
-    {
-     "t": "01:56",
-     "n": "Hechos: los últimos días de Pablo"
-    },
-    {
-     "t": "05:34",
-     "n": "Trófimo y la acusación falsa"
-    },
-    {
-     "t": "06:32",
-     "n": "El muro del templo"
-    },
-    {
-     "t": "07:46",
-     "n": "Acordémonos de dónde estábamos (Efesios 2:11-12)"
-    },
-    {
-     "t": "08:48",
-     "n": "«Prohibido pasar»: la inscripción del templo"
-    },
-    {
-     "t": "10:24",
-     "n": "Hechos cercanos por la sangre de Cristo (Efesios 2:13)"
-    },
-    {
-     "t": "11:16",
-     "n": "Una sola cosa: la fe en Cristo"
-    },
-    {
-     "t": "13:02",
-     "n": "La paz mediante la sangre de su cruz (Colosenses 1:20)"
-    },
-    {
-     "t": "13:31",
-     "n": "¿Estás en paz con Dios?"
-    },
-    {
-     "t": "14:21",
-     "n": "Él es nuestra paz (Efesios 2:14)"
-    },
-    {
-     "t": "16:28",
-     "n": "Un solo y nuevo hombre (Efesios 2:15)"
-    },
-    {
-     "t": "18:06",
-     "n": "Matando las enemistades"
-    },
-    {
-     "t": "18:42",
-     "n": "La iglesia primitiva: todo en común"
-    },
-    {
-     "t": "20:04",
-     "n": "Acceso al Padre (Efesios 2:16-18)"
-    },
-    {
-     "t": "21:12",
-     "n": "No levantemos los muros que Cristo rompió"
-    },
-    {
-     "t": "23:20",
-     "n": "Familia de Dios (Efesios 2:19)"
-    },
-    {
-     "t": "23:57",
-     "n": "¿Eres consciente de que eres familia de Dios?"
-    },
-    {
-     "t": "26:11",
-     "n": "También para el extranjero (Levítico 22:18)"
-    },
-    {
-     "t": "27:08",
-     "n": "Derribar el muro le costó la vida a Cristo"
-    },
-    {
-     "t": "28:37",
-     "n": "De excluidos a piedras vivas (Efesios 2:20-22)"
-    },
-    {
-     "t": "30:04",
-     "n": "Valoremos el sacrificio"
-    },
-    {
-     "t": "31:08",
-     "n": "Jesús es el camino"
-    },
-    {
-     "t": "32:11",
-     "n": "Oración final"
-    }
-   ],
-   "slug": "2026-11-01-el-derribo-el-muro"
-  },
   {
    "video_id": "hDFCU93S0Io",
    "fecha": "2026-10-25",
@@ -1115,22 +1007,6 @@
  ],
  "shorts": [
   {
-   "video_id": "t3GPwMGzLjs",
-   "fecha": "2026-07-26",
-   "publicado": "2026-12-05",
-   "predicador": "Felipe Albacete",
-   "sermon": "Propósito - misión en acción",
-   "titulo": "No te trajo aquí para ser un obeso espiritual"
-  },
-  {
-   "video_id": "qwftwsW0QBI",
-   "fecha": "2026-05-31",
-   "publicado": "2026-12-05",
-   "predicador": "Carlos Lamus",
-   "sermon": "La fe en medio del silencio",
-   "titulo": "Sí o sí llegaré hasta su presencia"
-  },
-  {
    "video_id": "YDyrbjP8USM",
    "fecha": "2026-08-30",
    "publicado": "2026-12-04",
@@ -1419,14 +1295,6 @@
    "titulo": "Enseña a tus hijos a encontrar a Jesús"
   },
   {
-   "video_id": "l_3NiSXsuIw",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-12",
-   "predicador": "Carlos Campos",
-   "sermon": "Él derribó el muro",
-   "titulo": "De excluidos a piedras vivas"
-  },
-  {
    "video_id": "wutMUNiHYtA",
    "fecha": "2026-05-24",
    "publicado": "2026-11-11",
@@ -1449,14 +1317,6 @@
    "predicador": "Carlos Lamus",
    "sermon": "La fe en medio del silencio",
    "titulo": "No le digas a Dios por qué, dile para qué"
-  },
-  {
-   "video_id": "hh1aMicKndU",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-10",
-   "predicador": "Carlos Campos",
-   "sermon": "Él derribó el muro",
-   "titulo": "Lo único que te acerca a Dios"
   },
   {
    "video_id": "g-tWp_89r5o",
@@ -1483,14 +1343,6 @@
    "titulo": "Para qué voy a salir a evangelizar"
   },
   {
-   "video_id": "eVoTdanreyY",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-08",
-   "predicador": "Carlos Campos",
-   "sermon": "Él derribó el muro",
-   "titulo": "Sabes que eres familia de Dios"
-  },
-  {
    "video_id": "kmJfo_6S8mA",
    "fecha": "2026-08-30",
    "publicado": "2026-11-07",
@@ -1515,28 +1367,12 @@
    "titulo": "No puedes conducir en China con tu carné"
   },
   {
-   "video_id": "3pbry2YR33w",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-06",
-   "predicador": "Carlos Campos",
-   "sermon": "Él derribó el muro",
-   "titulo": "Estás en paz con Dios"
-  },
-  {
    "video_id": "8Fgwn6I3UEk",
    "fecha": "2026-09-13",
    "publicado": "2026-11-05",
    "predicador": "Marcus Benicio",
    "sermon": "El espejo",
    "titulo": "El peligro no es rechazar la palabra"
-  },
-  {
-   "video_id": "j9IZ17J_PZ4",
-   "fecha": "2026-11-01",
-   "publicado": "2026-11-05",
-   "predicador": "Carlos Campos",
-   "sermon": "Él derribó el muro",
-   "titulo": "No levantes el muro que Cristo derribó"
   },
   {
    "video_id": "T3ScYSrtj54",
@@ -1555,14 +1391,6 @@
    "titulo": "Es pan, es símbolo"
   },
   {
-   "video_id": "eW48ABK5n7o",
-   "fecha": "2024-09-08",
-   "publicado": "2026-11-03",
-   "predicador": "Felipe Albacete",
-   "sermon": "Tres claves del camino",
-   "titulo": "El camino manda"
-  },
-  {
    "video_id": "cOP7sjCVjHk",
    "fecha": "2026-10-25",
    "publicado": "2026-11-03",
@@ -1571,29 +1399,112 @@
    "titulo": "Cuatro para cincuenta"
   },
   {
-   "video_id": "_0uPQYiQBcs",
-   "fecha": "2024-09-29",
-   "publicado": "2026-11-02",
-   "predicador": "Felipe Albacete",
-   "sermon": "Una herencia espiritual",
-   "titulo": "Una herencia espiritual"
-  },
-  {
-   "video_id": "M1FYTqJ7Ah0",
-   "fecha": "2024-09-22",
-   "publicado": "2026-11-02",
-   "predicador": "Felipe Albacete",
-   "sermon": "Crecer hacia la madurez",
-   "titulo": "La vida cristiana no es fácil"
-  },
-  {
-   "video_id": "NLiwNLts_xU",
-   "fecha": "2025-05-11",
-   "publicado": "2026-11-01",
+   "video_id": "pgIs-ZbFXYI",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-31",
    "predicador": "Carlos Campos",
-   "sermon": "Servid a Jehová con integridad y verdad",
-   "titulo": "Dios no pide hombres perfectos"
+   "sermon": "Una familia que levanta",
+   "titulo": "No estás solo"
+  },
+  {
+   "video_id": "HJxBZnJHnjc",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-30",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "El cuerpo se cuida solo"
+  },
+  {
+   "video_id": "yAOT-9MzjsU",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-29",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "A tu conciencia y a Dios no los engañas"
+  },
+  {
+   "video_id": "uo3N7sgR_mc",
+   "fecha": "2025-07-06",
+   "publicado": "2026-10-28",
+   "predicador": "Carlos Campos",
+   "sermon": "El evangelio de la salvación",
+   "titulo": "Matamos a sus esposos"
+  },
+  {
+   "video_id": "wZ40oyGcPIw",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-28",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "Él cargó la cruz"
+  },
+  {
+   "video_id": "WXWZQOCjsGs",
+   "fecha": "2025-07-27",
+   "publicado": "2026-10-27",
+   "predicador": "Francisco",
+   "sermon": "El evangelio",
+   "titulo": "Cristo no es un hada madrina"
+  },
+  {
+   "video_id": "ei8l_pt7wtw",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-27",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "Restaurar no es esconder"
+  },
+  {
+   "video_id": "8hdEvuNJXA8",
+   "fecha": "2025-08-03",
+   "publicado": "2026-10-26",
+   "predicador": "Felipe Albacete",
+   "sermon": "Edificados sobre el fundamento",
+   "titulo": "Novios de la iglesia"
+  },
+  {
+   "video_id": "CM-PpGYXVuE",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-26",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "Carga compartida o carga propia"
+  },
+  {
+   "video_id": "l73jEEA1jQQ",
+   "fecha": "2025-08-10",
+   "publicado": "2026-10-25",
+   "predicador": "Carlos Campos",
+   "sermon": "Salvos por fe",
+   "titulo": "Quejarse a Dios o de Dios"
+  },
+  {
+   "video_id": "BNpDalMMGGI",
+   "fecha": "2026-10-18",
+   "publicado": "2026-10-25",
+   "predicador": "Carlos Campos",
+   "sermon": "Una familia que levanta",
+   "titulo": "Se equivoca el que trabaja"
   }
+ ],
+ "privados": [
+  "3pbry2YR33w",
+  "AIVd0YkfULo",
+  "M1FYTqJ7Ah0",
+  "NLiwNLts_xU",
+  "_0uPQYiQBcs",
+  "_lvYRfgozhg",
+  "eVoTdanreyY",
+  "eW48ABK5n7o",
+  "gul6VDLOgCk",
+  "hh1aMicKndU",
+  "ic70CST6Ap0",
+  "j9IZ17J_PZ4",
+  "kp3TTBPOE3w",
+  "l_3NiSXsuIw",
+  "qwftwsW0QBI",
+  "sbhOs2dZxs4",
+  "t3GPwMGzLjs"
  ],
  "agenda": [
   {
