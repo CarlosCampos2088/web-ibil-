@@ -21,11 +21,21 @@ La web está publicada en https://www.iglesiabautistalogrono.com, en Cloudflare 
   - DSC02544 es Carlos (no es Gabriel Pérez) y ya está publicada.
 - Mapa: imagen estática de OpenStreetMap; nunca un mapa de Google incrustado.
 - Cantata del 20/12: descrita con sencillez (himnos y canciones).
+- Calendario público «IBIL · Actividades» (lo mantiene la sesión de Redes y avisos). Desde el 05/12 la web enlaza a la suscripción en /agenda/ y no lo inserta. Las invitaciones automáticas están desactivadas. La agenda sigue saliendo de agenda_iglesia.json.
 
 ## Pendiente de Carlos
 1. **Dominio con ñ**: iglesiabautistalogroño.com (xn--iglesiabautistalogroo-vbc.com) muestra todavía la página de aparcamiento de GoDaddy. Hay que crear en GoDaddy, en «Reenvío», una redirección permanente (301), sin enmascaramiento, a https://www.iglesiabautistalogrono.com. Carlos lo deja para otro día.
 2. **Search Console**: confirmar si está dado de alta y enviar `/sitemap.xml`.
-3. La ficha de Google como propietario, las reseñas y los directorios ya están hechos (Carlos, 05/12).
+3. Cloudflare Web Analytics (sin cookies), unos 5 minutos.
+4. Comprobar el enlace de privacidad de la app IEBIL Publicador en Google Cloud.
+5. Cancelar el bot de Telegram (sesión Redes y vídeos).
+6. Confirmar si el pastor revisó «Nosotros» y «Qué creemos» (las preguntas frecuentes sí están aprobadas).
+7. La ficha de Google como propietario, las reseñas y los directorios ya están hechos (Carlos, 05/12).
+
+## Ideas para Claude, cuando Carlos diga
+- Página «Navidad en IBIL» con la cantata del 20/12 y los cultos de diciembre; conviene antes del 12/12.
+- Revisión de calidad completa en el móvil: velocidad, accesibilidad y enlaces.
+- Borrar las ramas ya fusionadas: fotos-favoritas, mejoras-noche, preguntas-que-creemos y sermon-texto-1018.
 
 ## Reglas que no cambian
 - Contraseñas y claves las teclea Carlos; nunca en el chat ni en el código.
