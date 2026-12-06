@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T00:56",
+ "generado": "2026-12-06T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1007,6 +1007,14 @@
  ],
  "shorts": [
   {
+   "video_id": "pFlKktt_iW8",
+   "fecha": "2026-05-24",
+   "publicado": "2026-12-06",
+   "predicador": "Felipe Albacete",
+   "sermon": "El origen de la mayordomía",
+   "titulo": "Dios te prueba por el bolsillo"
+  },
+  {
    "video_id": "t3GPwMGzLjs",
    "fecha": "2026-07-26",
    "publicado": "2026-12-05",
@@ -1477,19 +1485,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Edificados sobre el fundamento",
    "titulo": "Novios de la iglesia"
-  },
-  {
-   "video_id": "CM-PpGYXVuE",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-26",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "Carga compartida o carga propia"
   }
  ],
- "privados": [
-  "pFlKktt_iW8"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-09",
