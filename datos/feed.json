@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T13:50",
+ "generado": "2026-12-07T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1015,6 +1015,14 @@
    "titulo": "El amor lo llevó a obedecer hasta la muerte"
   },
   {
+   "video_id": "8a4gPdDRVOU",
+   "fecha": "2026-04-05",
+   "publicado": "2026-12-07",
+   "predicador": "Marcus Benicio",
+   "sermon": "Hay Cristo para todas las cosas",
+   "titulo": "Nadie sale de viaje con el depósito a la mitad"
+  },
+  {
    "video_id": "pFlKktt_iW8",
    "fecha": "2026-05-24",
    "publicado": "2026-12-06",
@@ -1477,19 +1485,9 @@
    "predicador": "Francisco",
    "sermon": "El evangelio",
    "titulo": "Cristo no es un hada madrina"
-  },
-  {
-   "video_id": "ei8l_pt7wtw",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-27",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "Restaurar no es esconder"
   }
  ],
- "privados": [
-  "8a4gPdDRVOU"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-09",
