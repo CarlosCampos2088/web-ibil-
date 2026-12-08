@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T13:50",
+ "generado": "2026-12-08T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1015,6 +1015,14 @@
    "titulo": "Mucha información sobre Dios"
   },
   {
+   "video_id": "oOoCenj898g",
+   "fecha": "2026-03-15",
+   "publicado": "2026-12-08",
+   "predicador": "Felipe Albacete",
+   "sermon": "Caminando en obediencia",
+   "titulo": "Oír y obedecer eran la misma palabra"
+  },
+  {
    "video_id": "ZxO3KH_eEvQ",
    "fecha": "2026-04-19",
    "publicado": "2026-12-07",
@@ -1477,26 +1485,10 @@
    "predicador": "Carlos Campos",
    "sermon": "El evangelio de la salvación",
    "titulo": "Matamos a sus esposos"
-  },
-  {
-   "video_id": "wZ40oyGcPIw",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-28",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "Él cargó la cruz"
   }
  ],
- "privados": [
-  "oOoCenj898g"
- ],
+ "privados": [],
  "agenda": [
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:00",
-   "nombre": "Discipulado: Jesús, el centro de la historia",
-   "detalle": ""
-  },
   {
    "fecha": "2026-12-13",
    "hora": "11:30",
