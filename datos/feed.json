@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T17:50",
+ "generado": "2026-12-09T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "No le digas que le amas"
   },
   {
+   "video_id": "bdAly71m6Rs",
+   "fecha": "2026-02-01",
+   "publicado": "2026-12-09",
+   "predicador": "Carlos Campos",
+   "sermon": "Dios es amor",
+   "titulo": "Por qué lo hizo por amor"
+  },
+  {
    "video_id": "AAbiXOXm07Q",
    "fecha": "2026-03-29",
    "publicado": "2026-12-08",
@@ -1557,19 +1565,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Una familia que levanta",
    "titulo": "El cuerpo se cuida solo"
-  },
-  {
-   "video_id": "yAOT-9MzjsU",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-29",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "A tu conciencia y a Dios no los engañas"
   }
  ],
- "privados": [
-  "bdAly71m6Rs"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-13",
