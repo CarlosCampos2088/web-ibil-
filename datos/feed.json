@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T22:50",
+ "generado": "2026-12-09T16:33",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1007,6 +1007,14 @@
  ],
  "shorts": [
   {
+   "video_id": "VDz32AxFX0M",
+   "fecha": "2026-03-01",
+   "publicado": "2026-12-09",
+   "predicador": "Carlos Campos",
+   "sermon": "Si me amáis",
+   "titulo": "No le digas que le amas"
+  },
+  {
    "video_id": "AAbiXOXm07Q",
    "fecha": "2026-03-29",
    "publicado": "2026-12-08",
@@ -1477,17 +1485,12 @@
    "predicador": "Carlos Campos",
    "sermon": "Una familia que levanta",
    "titulo": "A tu conciencia y a Dios no los engañas"
-  },
-  {
-   "video_id": "uo3N7sgR_mc",
-   "fecha": "2025-07-06",
-   "publicado": "2026-10-28",
-   "predicador": "Carlos Campos",
-   "sermon": "El evangelio de la salvación",
-   "titulo": "Matamos a sus esposos"
   }
  ],
- "privados": [],
+ "privados": [
+  "bOZHCzdLeT4",
+  "bdAly71m6Rs"
+ ],
  "agenda": [
   {
    "fecha": "2026-12-13",
