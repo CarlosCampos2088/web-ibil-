@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T16:33",
+ "generado": "2026-12-09T17:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1003,6 +1003,86 @@
     }
    ],
    "slug": "2026-04-05-hay-cristo-para-todas-las-cosas"
+  },
+  {
+   "video_id": "bOZHCzdLeT4",
+   "fecha": "2026-03-29",
+   "publicado": "2026-12-09",
+   "predicador": "Marcus Benicio",
+   "titulo": "Esta es la vida eterna",
+   "pasaje": "Juan 17:3",
+   "resumen": "El domingo la multitud gritaba «hosanna» mientras Jesús entraba en Jerusalén. El viernes, buena parte de esa misma gente gritaba «crucifícalo». ¿Cómo cambia así un corazón en cinco días? La respuesta del Pr. Marcus Benicio es que no cambió nada: estaban allí el domingo, pero no conocían a Jesús.",
+   "capitulos": [
+    {
+     "t": "00:00",
+     "n": "Juan 17:1-6"
+    },
+    {
+     "t": "03:09",
+     "n": "Domingo de Ramos: hosanna y crucifícalo"
+    },
+    {
+     "t": "06:13",
+     "n": "Hechos 1: en los últimos minutos y aún no lo conocían"
+    },
+    {
+     "t": "08:11",
+     "n": "El padre famoso al que nunca conociste"
+    },
+    {
+     "t": "10:21",
+     "n": "Dios como una consola de sonido"
+    },
+    {
+     "t": "11:58",
+     "n": "Mucha información, poco conocimiento"
+    },
+    {
+     "t": "13:49",
+     "n": "La vida eterna no es un lugar"
+    },
+    {
+     "t": "16:09",
+     "n": "La eternidad es una relación"
+    },
+    {
+     "t": "17:05",
+     "n": "La religión la hacemos nosotros"
+    },
+    {
+     "t": "17:45",
+     "n": "El chocolate y la cara por la mañana"
+    },
+    {
+     "t": "21:39",
+     "n": "Conocer a Dios por la palabra y la obediencia"
+    },
+    {
+     "t": "26:18",
+     "n": "Conocer a Dios requiere intencionalidad"
+    },
+    {
+     "t": "28:18",
+     "n": "¿Tenemos hambre de Dios?"
+    },
+    {
+     "t": "32:05",
+     "n": "«Sé en quién he creído»: 700 km recordando"
+    },
+    {
+     "t": "33:57",
+     "n": "Si no quieres problemas, aléjate de Dios"
+    },
+    {
+     "t": "38:23",
+     "n": "Cerca, pero no dentro"
+    },
+    {
+     "t": "39:49",
+     "n": "La calidad de tu vida espiritual"
+    }
+   ],
+   "slug": "2026-03-29-esta-es-la-vida-eterna"
   }
  ],
  "shorts": [
@@ -1488,7 +1568,6 @@
   }
  ],
  "privados": [
-  "bOZHCzdLeT4",
   "bdAly71m6Rs"
  ],
  "agenda": [
