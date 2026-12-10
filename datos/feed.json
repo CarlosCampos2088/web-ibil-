@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T00:50",
+ "generado": "2026-12-10T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1087,6 +1087,14 @@
  ],
  "shorts": [
   {
+   "video_id": "7qn_xkVsOvQ",
+   "fecha": "2026-01-25",
+   "publicado": "2026-12-10",
+   "predicador": "Felipe Albacete",
+   "sermon": "Un concepto nuevo de amor",
+   "titulo": "Como piensas en tu corazón, así eres"
+  },
+  {
    "video_id": "VDz32AxFX0M",
    "fecha": "2026-03-01",
    "publicado": "2026-12-09",
@@ -1557,18 +1565,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Una familia que levanta",
    "titulo": "No estás solo"
-  },
-  {
-   "video_id": "HJxBZnJHnjc",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-30",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "El cuerpo se cuida solo"
   }
  ],
  "privados": [
-  "7qn_xkVsOvQ",
   "kKfCA7bHoXA"
  ],
  "agenda": [
