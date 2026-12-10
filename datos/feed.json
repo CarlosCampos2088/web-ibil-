@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T13:50",
+ "generado": "2026-12-10T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "Como piensas en tu corazón, así eres"
   },
   {
+   "video_id": "kKfCA7bHoXA",
+   "fecha": "2026-01-04",
+   "publicado": "2026-12-10",
+   "predicador": "Carlos Campos",
+   "sermon": "Seis compromisos para 2026",
+   "titulo": "Lo firmaría Jesús"
+  },
+  {
    "video_id": "VDz32AxFX0M",
    "fecha": "2026-03-01",
    "publicado": "2026-12-09",
@@ -1557,19 +1565,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "Cuatro para cincuenta"
-  },
-  {
-   "video_id": "pgIs-ZbFXYI",
-   "fecha": "2026-10-18",
-   "publicado": "2026-10-31",
-   "predicador": "Carlos Campos",
-   "sermon": "Una familia que levanta",
-   "titulo": "No estás solo"
   }
  ],
- "privados": [
-  "kKfCA7bHoXA"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-13",
