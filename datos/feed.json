@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T13:50",
+ "generado": "2026-12-11T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "Cristo, la clave para entender la Biblia"
   },
   {
+   "video_id": "D5BIzFdJ-gg",
+   "fecha": "2025-12-14",
+   "publicado": "2026-12-11",
+   "predicador": "Carlos Campos",
+   "sermon": "La sombra y la sustancia",
+   "titulo": "Ningún hueso quebrado"
+  },
+  {
    "video_id": "7qn_xkVsOvQ",
    "fecha": "2026-01-25",
    "publicado": "2026-12-10",
@@ -1557,19 +1565,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Los grandes perdedores",
    "titulo": "A Dios nada le sorprende"
-  },
-  {
-   "video_id": "9R0jg9a9qiQ",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-04",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "Es pan, es símbolo"
   }
  ],
- "privados": [
-  "D5BIzFdJ-gg"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-13",
