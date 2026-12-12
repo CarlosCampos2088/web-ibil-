@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T17:50",
+ "generado": "2026-12-12T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "Una misión de rescate"
   },
   {
+   "video_id": "3ozN51xFb7Y",
+   "fecha": "2025-11-30",
+   "publicado": "2026-12-12",
+   "predicador": "Carlos Lamus",
+   "sermon": "Jesús, nuestro tabernáculo",
+   "titulo": "Dios plantó una semilla, y eres tú"
+  },
+  {
    "video_id": "Kt4eeB0qb0E",
    "fecha": "2025-12-21",
    "publicado": "2026-12-11",
@@ -1557,19 +1565,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Las apariencias engañan",
    "titulo": "No puedes conducir en China con tu carné"
-  },
-  {
-   "video_id": "8Fgwn6I3UEk",
-   "fecha": "2026-09-13",
-   "publicado": "2026-11-05",
-   "predicador": "Marcus Benicio",
-   "sermon": "El espejo",
-   "titulo": "El peligro no es rechazar la palabra"
   }
  ],
- "privados": [
-  "3ozN51xFb7Y"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-13",
