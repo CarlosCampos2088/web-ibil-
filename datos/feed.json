@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T00:50",
+ "generado": "2026-12-13T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1087,6 +1087,14 @@
  ],
  "shorts": [
   {
+   "video_id": "6MMzj0CpbBw",
+   "fecha": "2025-11-23",
+   "publicado": "2026-12-13",
+   "predicador": "Felipe Albacete",
+   "sermon": "En el nombre de Jesús",
+   "titulo": "No queremos un Dios low cost"
+  },
+  {
    "video_id": "5Xe2uADI7FA",
    "fecha": "2025-12-07",
    "publicado": "2026-12-12",
@@ -1557,18 +1565,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "El hígado que quería ser ojo"
-  },
-  {
-   "video_id": "Jp7LL4QN7sc",
-   "fecha": "2026-09-06",
-   "publicado": "2026-11-06",
-   "predicador": "Felipe Albacete",
-   "sermon": "Las apariencias engañan",
-   "titulo": "No puedes conducir en China con tu carné"
   }
  ],
  "privados": [
-  "6MMzj0CpbBw",
   "m5b_sZeNFRY"
  ],
  "agenda": [
