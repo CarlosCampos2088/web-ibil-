@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:50",
+ "generado": "2026-12-13T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "No queremos un Dios low cost"
   },
   {
+   "video_id": "m5b_sZeNFRY",
+   "fecha": "2025-11-09",
+   "publicado": "2026-12-13",
+   "predicador": "Carlos Campos",
+   "sermon": "Convicción, confesión y comunión",
+   "titulo": "Fiel y justo para perdonar"
+  },
+  {
    "video_id": "5Xe2uADI7FA",
    "fecha": "2025-12-07",
    "publicado": "2026-12-12",
@@ -1557,19 +1565,9 @@
    "predicador": "Carlos Lamus",
    "sermon": "El encargo de David a Salomón",
    "titulo": "Sé específico con Dios"
-  },
-  {
-   "video_id": "FP4Fwdz5zhI",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-07",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "El hígado que quería ser ojo"
   }
  ],
- "privados": [
-  "m5b_sZeNFRY"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-13",
