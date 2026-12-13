@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T22:50",
+ "generado": "2026-12-14T00:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1567,13 +1567,11 @@
    "titulo": "Sé específico con Dios"
   }
  ],
- "privados": [],
+ "privados": [
+  "9qrHtuCS0Fs",
+  "s8jzNhoSFeg"
+ ],
  "agenda": [
-  {
-   "fecha": "2026-12-13",
-   "hora": "11:30",
-   "nombre": "Culto con Cena del Señor"
-  },
   {
    "fecha": "2026-12-16",
    "hora": "19:00",
