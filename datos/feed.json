@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T00:50",
+ "generado": "2026-12-14T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1087,6 +1087,14 @@
  ],
  "shorts": [
   {
+   "video_id": "9qrHtuCS0Fs",
+   "fecha": "2025-10-26",
+   "publicado": "2026-12-14",
+   "predicador": "Felipe A.",
+   "sermon": "En la casa del Padre hay paz",
+   "titulo": "Es en la iglesia donde se crece"
+  },
+  {
    "video_id": "6MMzj0CpbBw",
    "fecha": "2025-11-23",
    "publicado": "2026-12-13",
@@ -1557,18 +1565,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Aún no es el fin",
    "titulo": "Para qué voy a salir a evangelizar"
-  },
-  {
-   "video_id": "kmJfo_6S8mA",
-   "fecha": "2026-08-30",
-   "publicado": "2026-11-07",
-   "predicador": "Carlos Lamus",
-   "sermon": "El encargo de David a Salomón",
-   "titulo": "Sé específico con Dios"
   }
  ],
  "privados": [
-  "9qrHtuCS0Fs",
   "s8jzNhoSFeg"
  ],
  "agenda": [
