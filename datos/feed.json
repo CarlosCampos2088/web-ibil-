@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T13:50",
+ "generado": "2026-12-14T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "Es en la iglesia donde se crece"
   },
   {
+   "video_id": "s8jzNhoSFeg",
+   "fecha": "2025-10-19",
+   "publicado": "2026-12-14",
+   "predicador": "Carlos Campos",
+   "sermon": "Jesucristo, el arquitecto perfecto",
+   "titulo": "Somos albañiles, no engañiles"
+  },
+  {
    "video_id": "6MMzj0CpbBw",
    "fecha": "2025-11-23",
    "publicado": "2026-12-13",
@@ -1557,19 +1565,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "No vengo a recibir una bendición"
-  },
-  {
-   "video_id": "qRNVe6Zslus",
-   "fecha": "2026-08-16",
-   "publicado": "2026-11-08",
-   "predicador": "Felipe Albacete",
-   "sermon": "Aún no es el fin",
-   "titulo": "Para qué voy a salir a evangelizar"
   }
  ],
- "privados": [
-  "s8jzNhoSFeg"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2026-12-16",
