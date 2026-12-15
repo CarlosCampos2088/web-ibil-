@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:50",
+ "generado": "2026-12-15T23:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1095,6 +1095,14 @@
    "titulo": "Libres para servir"
   },
   {
+   "video_id": "oFphUohvZ1s",
+   "fecha": "2025-10-05",
+   "publicado": "2026-12-15",
+   "predicador": "Dr. Julio Díaz",
+   "sermon": "Defensa de la esperanza",
+   "titulo": "Amar a quien te desprecia"
+  },
+  {
    "video_id": "9qrHtuCS0Fs",
    "fecha": "2025-10-26",
    "publicado": "2026-12-14",
@@ -1557,19 +1565,9 @@
    "predicador": "Carlos Lamus",
    "sermon": "La fe en medio del silencio",
    "titulo": "No le digas a Dios por qué, dile para qué"
-  },
-  {
-   "video_id": "g-tWp_89r5o",
-   "fecha": "2026-07-26",
-   "publicado": "2026-11-09",
-   "predicador": "Felipe Albacete",
-   "sermon": "Propósito - misión en acción",
-   "titulo": "Buscad primeramente el reino de Dios… y ya"
   }
  ],
- "privados": [
-  "oFphUohvZ1s"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
