@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T00:50",
+ "generado": "2026-12-15T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1087,6 +1087,14 @@
  ],
  "shorts": [
   {
+   "video_id": "xCfaz-ysOAA",
+   "fecha": "2025-10-12",
+   "publicado": "2026-12-15",
+   "predicador": "Carlos Campos",
+   "sermon": "Firmes en la libertad que sirve en amor",
+   "titulo": "Libres para servir"
+  },
+  {
    "video_id": "9qrHtuCS0Fs",
    "fecha": "2025-10-26",
    "publicado": "2026-12-14",
@@ -1557,19 +1565,10 @@
    "predicador": "Felipe Albacete",
    "sermon": "Propósito - misión en acción",
    "titulo": "Buscad primeramente el reino de Dios… y ya"
-  },
-  {
-   "video_id": "PA0c67DFm6A",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-09",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "No vengo a recibir una bendición"
   }
  ],
  "privados": [
-  "oFphUohvZ1s",
-  "xCfaz-ysOAA"
+  "oFphUohvZ1s"
  ],
  "agenda": [],
  "diario": [
