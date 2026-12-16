@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T00:50",
+ "generado": "2026-12-16T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1087,6 +1087,14 @@
  ],
  "shorts": [
   {
+   "video_id": "DLUGwZZ1tqU",
+   "fecha": "2025-09-28",
+   "publicado": "2026-12-16",
+   "predicador": "Felipe A.",
+   "sermon": "Sea Dios veraz",
+   "titulo": "Libre examen, no libre interpretación"
+  },
+  {
    "video_id": "xCfaz-ysOAA",
    "fecha": "2025-10-12",
    "publicado": "2026-12-15",
@@ -1557,18 +1565,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "Quién es Jesús"
-  },
-  {
-   "video_id": "_a8Y5NPi-CI",
-   "fecha": "2026-05-31",
-   "publicado": "2026-11-10",
-   "predicador": "Carlos Lamus",
-   "sermon": "La fe en medio del silencio",
-   "titulo": "No le digas a Dios por qué, dile para qué"
   }
  ],
  "privados": [
-  "DLUGwZZ1tqU",
   "KxUAY2WnU1A",
   "aCGTyqKNRnQ"
  ],
