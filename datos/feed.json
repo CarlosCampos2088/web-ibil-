@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T13:50",
+ "generado": "2026-12-17T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1227,6 +1227,14 @@
    "titulo": "La Biblia no es un amuleto"
   },
   {
+   "video_id": "6KQ_OZnFQ5Y",
+   "fecha": "2025-08-17",
+   "publicado": "2026-12-17",
+   "predicador": "Felipe Albacete",
+   "sermon": "Esfuérzate en la gracia",
+   "titulo": "Qué es la gracia"
+  },
+  {
    "video_id": "DLUGwZZ1tqU",
    "fecha": "2025-09-28",
    "publicado": "2026-12-16",
@@ -1689,19 +1697,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "Yo era ciego y ahora veo"
-  },
-  {
-   "video_id": "cGCt8O3UbuQ",
-   "fecha": "2026-05-17",
-   "publicado": "2026-11-12",
-   "predicador": "Marcus Benicio",
-   "sermon": "Qué diferencia a la iglesia",
-   "titulo": "Enseña a tus hijos a encontrar a Jesús"
   }
  ],
- "privados": [
-  "6KQ_OZnFQ5Y"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
