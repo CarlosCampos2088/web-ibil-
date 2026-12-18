@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T13:50",
+ "generado": "2026-12-18T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1227,6 +1227,14 @@
    "titulo": "Como un niño con su padre"
   },
   {
+   "video_id": "Vv4FGtriMKw",
+   "fecha": "2025-08-03",
+   "publicado": "2026-12-18",
+   "predicador": "Felipe Albacete",
+   "sermon": "Edificados sobre el fundamento",
+   "titulo": "La mejor predicación"
+  },
+  {
    "video_id": "OrdklMoVBB0",
    "fecha": "2025-09-14",
    "publicado": "2026-12-17",
@@ -1689,19 +1697,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "Lo que manda la cabeza"
-  },
-  {
-   "video_id": "sVTda5t_-Eg",
-   "fecha": "2026-04-26",
-   "publicado": "2026-11-13",
-   "predicador": "Felipe Albacete",
-   "sermon": "Más que vencedores",
-   "titulo": "Quién corre una carrera con la idea de perder"
   }
  ],
- "privados": [
-  "Vv4FGtriMKw"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
