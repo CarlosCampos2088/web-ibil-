@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T00:50",
+ "generado": "2026-12-18T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1219,6 +1219,14 @@
  ],
  "shorts": [
   {
+   "video_id": "rkc6YKIjOGk",
+   "fecha": "2025-08-10",
+   "publicado": "2026-12-18",
+   "predicador": "Carlos Campos",
+   "sermon": "Salvos por fe",
+   "titulo": "Como un niño con su padre"
+  },
+  {
    "video_id": "OrdklMoVBB0",
    "fecha": "2025-09-14",
    "publicado": "2026-12-17",
@@ -1689,19 +1697,10 @@
    "predicador": "Felipe Albacete",
    "sermon": "Más que vencedores",
    "titulo": "Quién corre una carrera con la idea de perder"
-  },
-  {
-   "video_id": "Dsn1rYrWbbo",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-13",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "Yo era ciego y ahora veo"
   }
  ],
  "privados": [
-  "Vv4FGtriMKw",
-  "rkc6YKIjOGk"
+  "Vv4FGtriMKw"
  ],
  "agenda": [],
  "diario": [
