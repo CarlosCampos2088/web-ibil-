@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T13:50",
+ "generado": "2026-12-19T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1227,6 +1227,14 @@
    "titulo": "Mi salvación está en sus manos"
   },
   {
+   "video_id": "lONENoUhYbM",
+   "fecha": "2025-07-06",
+   "publicado": "2026-12-19",
+   "predicador": "Carlos Campos",
+   "sermon": "El evangelio de la salvación",
+   "titulo": "Por qué Dios te amó"
+  },
+  {
    "video_id": "rkc6YKIjOGk",
    "fecha": "2025-08-10",
    "publicado": "2026-12-18",
@@ -1689,19 +1697,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "No venimos a recibir, venimos a dar"
-  },
-  {
-   "video_id": "-bOsGo9Nz9A",
-   "fecha": "2026-04-19",
-   "publicado": "2026-11-14",
-   "predicador": "Carlos Lamus",
-   "sermon": "El único camino a la obediencia",
-   "titulo": "Cuántos somos obedientes a Dios"
   }
  ],
- "privados": [
-  "lONENoUhYbM"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
