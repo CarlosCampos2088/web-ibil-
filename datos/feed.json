@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T17:50",
+ "generado": "2026-12-23T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "LRH5oWjavpU",
+   "fecha": "2026-09-13",
+   "publicado": "2026-12-23",
+   "predicador": "Marcus Benicio",
+   "sermon": "El espejo",
+   "titulo": "Qué tipo de cristiano quiero ser"
+  },
+  {
    "video_id": "DdP0IKBpRsA",
    "fecha": "2025-07-27",
    "publicado": "2026-12-19",
@@ -1861,19 +1869,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Hay Cristo para todas las cosas",
    "titulo": "Por qué Pablo eligió la palabra triunfo"
-  },
-  {
-   "video_id": "nomwDEcWKN0",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-15",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "No venimos a recibir, venimos a dar"
   }
  ],
- "privados": [
-  "LRH5oWjavpU"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
