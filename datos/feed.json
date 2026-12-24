@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T00:50",
+ "generado": "2026-12-24T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "1LkUpm3xYzY",
+   "fecha": "2026-09-06",
+   "publicado": "2026-12-24",
+   "predicador": "Felipe Albacete",
+   "sermon": "Las apariencias engañan",
+   "titulo": "Ser cristiano no es fácil"
+  },
+  {
    "video_id": "LRH5oWjavpU",
    "fecha": "2026-09-13",
    "publicado": "2026-12-23",
@@ -1861,18 +1869,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Sacerdocio universal",
    "titulo": "La iglesia no es una pensión"
-  },
-  {
-   "video_id": "xAMliPLS0Go",
-   "fecha": "2026-04-05",
-   "publicado": "2026-11-15",
-   "predicador": "Marcus Benicio",
-   "sermon": "Hay Cristo para todas las cosas",
-   "titulo": "Por qué Pablo eligió la palabra triunfo"
   }
  ],
  "privados": [
-  "1LkUpm3xYzY",
   "60oUPGS_Gnw"
  ],
  "agenda": [],
