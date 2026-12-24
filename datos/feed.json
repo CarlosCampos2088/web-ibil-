@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:50",
+ "generado": "2026-12-24T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1399,6 +1399,14 @@
    "titulo": "Ser cristiano no es fácil"
   },
   {
+   "video_id": "60oUPGS_Gnw",
+   "fecha": "2026-08-30",
+   "publicado": "2026-12-24",
+   "predicador": "Carlos Lamus",
+   "sermon": "El encargo de David a Salomón",
+   "titulo": "Habla bonito, pero es bíblico"
+  },
+  {
    "video_id": "LRH5oWjavpU",
    "fecha": "2026-09-13",
    "publicado": "2026-12-23",
@@ -1861,19 +1869,9 @@
    "predicador": "Marcus Benicio",
    "sermon": "Esta es la vida eterna",
    "titulo": "Sabía su nombre, pero no lo conocía"
-  },
-  {
-   "video_id": "AMbkTuPE4Qw",
-   "fecha": "2026-10-25",
-   "publicado": "2026-11-16",
-   "predicador": "Marcus Benicio",
-   "sermon": "Sacerdocio universal",
-   "titulo": "La iglesia no es una pensión"
   }
  ],
- "privados": [
-  "60oUPGS_Gnw"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
