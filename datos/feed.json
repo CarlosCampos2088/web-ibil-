@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T12:51",
+ "generado": "2026-12-25T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "j1FCD7B9pig",
+   "fecha": "2026-08-16",
+   "publicado": "2026-12-25",
+   "predicador": "Felipe Albacete",
+   "sermon": "Aún no es el fin",
+   "titulo": "No sé a qué hora llegamos, pero hay que conducir"
+  },
+  {
    "video_id": "1LkUpm3xYzY",
    "fecha": "2026-09-06",
    "publicado": "2026-12-24",
@@ -1861,19 +1869,10 @@
    "predicador": "Carlos Campos",
    "sermon": "Si me amáis",
    "titulo": "La conciencia bien alimentada"
-  },
-  {
-   "video_id": "dlXawHu9iuo",
-   "fecha": "2026-03-29",
-   "publicado": "2026-11-16",
-   "predicador": "Marcus Benicio",
-   "sermon": "Esta es la vida eterna",
-   "titulo": "Sabía su nombre, pero no lo conocía"
   }
  ],
  "privados": [
-  "OJdWwNt0CGk",
-  "j1FCD7B9pig"
+  "OJdWwNt0CGk"
  ],
  "agenda": [],
  "diario": [
