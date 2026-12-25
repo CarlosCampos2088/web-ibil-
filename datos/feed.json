@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T13:50",
+ "generado": "2026-12-25T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1399,6 +1399,14 @@
    "titulo": "No sé a qué hora llegamos, pero hay que conducir"
   },
   {
+   "video_id": "OJdWwNt0CGk",
+   "fecha": "2026-07-26",
+   "publicado": "2026-12-25",
+   "predicador": "Felipe Albacete",
+   "sermon": "Propósito - misión en acción",
+   "titulo": "El evangelio de Marcos es como un reel"
+  },
+  {
    "video_id": "1LkUpm3xYzY",
    "fecha": "2026-09-06",
    "publicado": "2026-12-24",
@@ -1861,19 +1869,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Caminando en obediencia",
    "titulo": "Una sola palabra y lo dejó todo"
-  },
-  {
-   "video_id": "RLIP8dXwzi0",
-   "fecha": "2026-03-01",
-   "publicado": "2026-11-17",
-   "predicador": "Carlos Campos",
-   "sermon": "Si me amáis",
-   "titulo": "La conciencia bien alimentada"
   }
  ],
- "privados": [
-  "OJdWwNt0CGk"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
