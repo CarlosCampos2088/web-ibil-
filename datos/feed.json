@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T17:50",
+ "generado": "2026-12-26T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1399,6 +1399,14 @@
    "titulo": "Por qué el Padre se alejó de su Hijo en la cruz"
   },
   {
+   "video_id": "2mdVhsD25Nc",
+   "fecha": "2026-05-24",
+   "publicado": "2026-12-26",
+   "predicador": "Felipe Albacete",
+   "sermon": "El origen de la mayordomía",
+   "titulo": "No es solo dinero"
+  },
+  {
    "video_id": "j1FCD7B9pig",
    "fecha": "2026-08-16",
    "publicado": "2026-12-25",
@@ -1861,19 +1869,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Dios es amor",
    "titulo": "La cruz, la mayor prueba de amor"
-  },
-  {
-   "video_id": "vqrwf83Gc8k",
-   "fecha": "2026-01-25",
-   "publicado": "2026-11-18",
-   "predicador": "Felipe Albacete",
-   "sermon": "Un concepto nuevo de amor",
-   "titulo": "Filia no vale, eros no sirve"
   }
  ],
- "privados": [
-  "2mdVhsD25Nc"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
