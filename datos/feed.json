@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T00:50",
+ "generado": "2026-12-26T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "tkENaOeuxBM",
+   "fecha": "2026-05-31",
+   "publicado": "2026-12-26",
+   "predicador": "Carlos Lamus",
+   "sermon": "La fe en medio del silencio",
+   "titulo": "Por qué el Padre se alejó de su Hijo en la cruz"
+  },
+  {
    "video_id": "j1FCD7B9pig",
    "fecha": "2026-08-16",
    "publicado": "2026-12-25",
@@ -1861,19 +1869,10 @@
    "predicador": "Felipe Albacete",
    "sermon": "Un concepto nuevo de amor",
    "titulo": "Filia no vale, eros no sirve"
-  },
-  {
-   "video_id": "Ql_-_mFJLzE",
-   "fecha": "2026-03-15",
-   "publicado": "2026-11-17",
-   "predicador": "Felipe Albacete",
-   "sermon": "Caminando en obediencia",
-   "titulo": "Una sola palabra y lo dejó todo"
   }
  ],
  "privados": [
-  "2mdVhsD25Nc",
-  "tkENaOeuxBM"
+  "2mdVhsD25Nc"
  ],
  "agenda": [],
  "diario": [
