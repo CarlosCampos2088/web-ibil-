@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T00:50",
+ "generado": "2026-12-27T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "63NB-SmYUx0",
+   "fecha": "2026-05-17",
+   "publicado": "2026-12-27",
+   "predicador": "Marcus Benicio",
+   "sermon": "Qué diferencia a la iglesia",
+   "titulo": "La evangelización no es un programa"
+  },
+  {
    "video_id": "tkENaOeuxBM",
    "fecha": "2026-05-31",
    "publicado": "2026-12-26",
@@ -1861,18 +1869,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Toda la Escritura habla de Cristo",
    "titulo": "Cristo, tu ciudad de refugio"
-  },
-  {
-   "video_id": "V2Mg7cVifHo",
-   "fecha": "2026-02-01",
-   "publicado": "2026-11-18",
-   "predicador": "Carlos Campos",
-   "sermon": "Dios es amor",
-   "titulo": "La cruz, la mayor prueba de amor"
   }
  ],
  "privados": [
-  "63NB-SmYUx0",
   "gmCD4KVd8xo"
  ],
  "agenda": [],
