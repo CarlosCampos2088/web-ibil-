@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T00:50",
+ "generado": "2026-12-28T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "97NOl7x3L8w",
+   "fecha": "2026-04-05",
+   "publicado": "2026-12-28",
+   "predicador": "Marcus Benicio",
+   "sermon": "Hay Cristo para todas las cosas",
+   "titulo": "Sé que soy pecador, y por eso no me meto ahí"
+  },
+  {
    "video_id": "63NB-SmYUx0",
    "fecha": "2026-05-17",
    "publicado": "2026-12-27",
@@ -1861,18 +1869,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "Una misión de rescate",
    "titulo": "Lo difícil da sentido a tu fe"
-  },
-  {
-   "video_id": "53qH7nvjiJQ",
-   "fecha": "2026-01-04",
-   "publicado": "2026-11-19",
-   "predicador": "Carlos Campos",
-   "sermon": "Seis compromisos para 2026",
-   "titulo": "Perdonar como Cristo nos perdonó"
   }
  ],
  "privados": [
-  "97NOl7x3L8w",
   "LqIPxYDjpqA"
  ],
  "agenda": [],
