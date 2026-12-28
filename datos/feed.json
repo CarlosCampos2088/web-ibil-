@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T20:50",
+ "generado": "2026-12-28T23:13",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1872,7 +1872,13 @@
   }
  ],
  "privados": [],
- "agenda": [],
+ "agenda": [
+  {
+   "fecha": "2027-01-15",
+   "hora": "20:00",
+   "nombre": "Vigilia de oración"
+  }
+ ],
  "diario": [
   {
    "fecha": "2026-12-27",
