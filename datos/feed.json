@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T13:50",
+ "generado": "2026-12-28T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1399,6 +1399,14 @@
    "titulo": "Sé que soy pecador, y por eso no me meto ahí"
   },
   {
+   "video_id": "LqIPxYDjpqA",
+   "fecha": "2026-03-29",
+   "publicado": "2026-12-28",
+   "predicador": "Marcus Benicio",
+   "sermon": "Esta es la vida eterna",
+   "titulo": "Tienes hambre de Dios o solo de pizza"
+  },
+  {
    "video_id": "63NB-SmYUx0",
    "fecha": "2026-05-17",
    "publicado": "2026-12-27",
@@ -1861,19 +1869,9 @@
    "predicador": "Carlos Campos",
    "sermon": "La sombra y la sustancia",
    "titulo": "El velo era su carne"
-  },
-  {
-   "video_id": "Qm_hBc-SmTg",
-   "fecha": "2025-12-07",
-   "publicado": "2026-11-20",
-   "predicador": "Felipe Albacete",
-   "sermon": "Una misión de rescate",
-   "titulo": "Lo difícil da sentido a tu fe"
   }
  ],
- "privados": [
-  "LqIPxYDjpqA"
- ],
+ "privados": [],
  "agenda": [],
  "diario": [
   {
