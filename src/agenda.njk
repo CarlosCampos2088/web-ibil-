@@ -10,6 +10,7 @@ permalink: /agenda/
   <div class="contenedor dos" style="align-items: start">
     <div>
       <h2>Próximas fechas</h2>
+      {% for a in avisosVigentes %}<p style="margin-top: var(--s-4)"><strong>{{ a.titulo }}.</strong> {{ a.texto }}</p>{% endfor %}
       {% if agendaProxima.length %}
       <ol class="agenda" role="list" style="margin-top: var(--s-5)">
         {% for a in agendaProxima %}

@@ -31,6 +31,11 @@ export default function (eleventyConfig) {
     const todos = [...(feed.agenda || []), ...(manual.actos || [])].filter((a) => a.fecha >= hoy);
     return todos.sort((a, b) => (a.fecha + a.hora).localeCompare(b.fecha + b.hora));
   });
+  // Avisos temporales de horario (datos/agenda.json › avisos): se ven hasta el día «hasta», incluido
+  eleventyConfig.addGlobalData("avisosVigentes", async () => {
+    const hoy = new Date().toISOString().slice(0, 10);
+    return ((await leerJson("datos/agenda.json", {})()).avisos || []).filter((a) => a.hasta >= hoy);
+  });
   const DIAS = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"], MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   eleventyConfig.addFilter("dia", (d) => new Date(d + "T12:00:00").getDate());
   eleventyConfig.addFilter("mes", (d) => MESES[new Date(d + "T12:00:00").getMonth()]);
