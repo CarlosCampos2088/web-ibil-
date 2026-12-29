@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T17:50",
+ "generado": "2026-12-29T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1399,6 +1399,14 @@
    "titulo": "No son reglas ni ritos"
   },
   {
+   "video_id": "Z1vPwnAgOSQ",
+   "fecha": "2026-03-01",
+   "publicado": "2026-12-29",
+   "predicador": "Carlos Campos",
+   "sermon": "Si me amáis",
+   "titulo": "No se recuerda lo que no se ha estudiado"
+  },
+  {
    "video_id": "97NOl7x3L8w",
    "fecha": "2026-04-05",
    "publicado": "2026-12-28",
@@ -1861,19 +1869,9 @@
    "predicador": "Carlos Lamus",
    "sermon": "Jesús, nuestro tabernáculo",
    "titulo": "Por qué no veo respuesta a mi oración"
-  },
-  {
-   "video_id": "uOqsgvg_5Og",
-   "fecha": "2025-11-23",
-   "publicado": "2026-11-21",
-   "predicador": "Felipe Albacete",
-   "sermon": "En el nombre de Jesús",
-   "titulo": "La frase que puede cancelar tu oración"
   }
  ],
- "privados": [
-  "Z1vPwnAgOSQ"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2027-01-15",
