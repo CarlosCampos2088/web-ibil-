@@ -31,7 +31,7 @@ permalink: /agenda/
       <h2>Cada semana</h2>
       <ol class="horario" role="list" style="margin-top: var(--s-5)">
         {% for a in iglesia.horarios.domingo %}<li><time>{{ a.hora }}</time><div><h3 class="h4">Domingo: {{ a.nombre }}</h3>{% if a.detalle %}<p>{{ a.detalle }}</p>{% endif %}</div></li>{% endfor %}
-        {% for a in iglesia.horarios.semana %}<li><time>{{ a.hora | truncate(5, true, "") }}</time><div><h3 class="h4">{{ a.cuando }}: {{ a.nombre }}</h3><p>{{ a.detalle }}</p></div></li>{% endfor %}
+        {% for a in iglesia.horarios.semana %}<li>{% if a.hora %}<time>{{ a.hora | truncate(5, true, "") }}</time>{% else %}<span aria-hidden="true">·</span>{% endif %}<div><h3 class="h4">{{ a.cuando }}: {{ a.nombre }}</h3><p>{{ a.detalle }}</p></div></li>{% endfor %}
       </ol>
       <p class="secundario" style="margin-top: var(--s-4)">Todo en {{ iglesia.direccion.calle }}, {{ iglesia.direccion.ciudad }}.</p>
     </div>

@@ -15,7 +15,7 @@ permalink: /vida-de-iglesia/
         {% for a in iglesia.horarios.domingo %}<li><time>{{ a.hora }}</time><div><h3 class="h4">Domingo: {{ a.nombre }}</h3><p>{{ a.detalle }}</p></div></li>{% endfor %}
       </ol>
       <ol class="horario" role="list">
-        {% for a in iglesia.horarios.semana %}<li><time>{{ a.hora | truncate(5, true, "") }}</time><div><h3 class="h4">{{ a.cuando }}: {{ a.nombre }}</h3><p>{{ a.detalle }}</p></div></li>{% endfor %}
+        {% for a in iglesia.horarios.semana %}<li>{% if a.hora %}<time>{{ a.hora | truncate(5, true, "") }}</time>{% else %}<span aria-hidden="true">·</span>{% endif %}<div><h3 class="h4">{{ a.cuando }}: {{ a.nombre }}</h3><p>{{ a.detalle }}</p></div></li>{% endfor %}
       </ol>
     </div>
     <p class="secundario" style="margin-top: var(--s-4)">Al menos una vez al trimestre comemos juntos después del culto. Durante el año: jóvenes, matrimonios, caminatas de oración, salidas evangelísticas y talleres. <a href="/agenda/">Agenda</a>.</p>
@@ -26,7 +26,7 @@ permalink: /vida-de-iglesia/
   <div class="contenedor destacado">
     <figure class="figura">{% foto "hermano-biblia", { sizes: "(min-width: 48rem) 50vw, 100vw" } %}</figure>
     <div class="prosa">
-      <p class="secundario">{{ iglesia.horarios.semana[2].cuando }}, de {{ iglesia.horarios.semana[2].hora }}</p>
+      <p class="secundario">{{ iglesia.horarios.semana[2].cuando }}</p>
       <h2 style="margin-top: var(--s-2)">Años Dorados</h2>
       <p class="grande">Un encuentro para mayores de 50 años: merienda, conversación, la Biblia y mucha risa. Y durante el año, paseos, encuentros y salidas.</p>
       <p>Si tienes más de 50 y te apetece conocer gente en Logroño, este es tu sitio. No hace falta ser de la iglesia.</p>

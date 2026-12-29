@@ -14,7 +14,7 @@ Resumen para asistentes y buscadores con inteligencia artificial. Datos oficiale
 - Domingo {{ a.hora }}: {{ a.nombre }}. {{ a.detalle }}
 {%- endfor %}
 {%- for a in iglesia.horarios.semana %}
-- {{ a.cuando }}, {{ a.hora }}: {{ a.nombre }}. {{ a.detalle }}
+- {{ a.cuando }}{% if a.hora %}, {{ a.hora }}{% endif %}: {{ a.nombre }}. {{ a.detalle }}
 {%- endfor %}
 - Entrada libre. No hace falta avisar ni conocer a nadie.
 

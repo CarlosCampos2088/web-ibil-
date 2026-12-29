@@ -69,10 +69,10 @@
         "detalle": "Una tarde larga de oración: adoración, gratitud e intercesión por la iglesia, Logroño, España y las naciones."
       },
       {
-        "cuando": "Primer sábado de cada mes",
-        "hora": "18:00",
+        "cuando": "Una vez al trimestre",
+        "hora": "",
         "nombre": "Años Dorados",
-        "detalle": "Encuentro para mayores de 50 años. Además, paseos, encuentros y actividades durante el año."
+        "detalle": "Encuentro para mayores de 50 años. Pregúntanos la próxima fecha por WhatsApp."
       }
     ]
   },
@@ -183,8 +183,8 @@
     },
     {
       "nombre": "Años Dorados",
-      "cuando": "Primer sábado de cada mes, 18:00",
-      "detalle": "Encuentro mensual para mayores de 50 años: merienda, conversación y la Biblia. Y durante el año, paseos y salidas."
+      "cuando": "Una vez al trimestre",
+      "detalle": "Encuentro para mayores de 50 años: merienda, conversación y la Biblia. Pregúntanos la próxima fecha por WhatsApp."
     },
     {
       "nombre": "Ministerio juvenil",
