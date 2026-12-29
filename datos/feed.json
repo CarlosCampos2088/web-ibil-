@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T00:50",
+ "generado": "2026-12-29T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1391,6 +1391,14 @@
  ],
  "shorts": [
   {
+   "video_id": "07UE8b_XME4",
+   "fecha": "2026-03-15",
+   "publicado": "2026-12-29",
+   "predicador": "Felipe Albacete",
+   "sermon": "Caminando en obediencia",
+   "titulo": "No son reglas ni ritos"
+  },
+  {
    "video_id": "97NOl7x3L8w",
    "fecha": "2026-04-05",
    "publicado": "2026-12-28",
@@ -1861,18 +1869,9 @@
    "predicador": "Felipe Albacete",
    "sermon": "En el nombre de Jesús",
    "titulo": "La frase que puede cancelar tu oración"
-  },
-  {
-   "video_id": "NjZqKAjvqcc",
-   "fecha": "2025-12-14",
-   "publicado": "2026-11-20",
-   "predicador": "Carlos Campos",
-   "sermon": "La sombra y la sustancia",
-   "titulo": "El velo era su carne"
   }
  ],
  "privados": [
-  "07UE8b_XME4",
   "Z1vPwnAgOSQ"
  ],
  "agenda": [
