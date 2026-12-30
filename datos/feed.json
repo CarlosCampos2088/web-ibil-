@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T17:50",
+ "generado": "2026-12-30T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1527,6 +1527,14 @@
    "titulo": "Ágape el amor que solo busca tu bien"
   },
   {
+   "video_id": "TwjqPWqqpNg",
+   "fecha": "2026-01-04",
+   "publicado": "2026-12-30",
+   "predicador": "Carlos Campos",
+   "sermon": "Seis compromisos para 2026",
+   "titulo": "Vístete de Cristo, y ya"
+  },
+  {
    "video_id": "07UE8b_XME4",
    "fecha": "2026-03-15",
    "publicado": "2026-12-29",
@@ -1989,19 +1997,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Convicción, confesión y comunión",
    "titulo": "El espejo de la Biblia"
-  },
-  {
-   "video_id": "-xlN1Tnw6s4",
-   "fecha": "2025-10-26",
-   "publicado": "2026-11-22",
-   "predicador": "Felipe A.",
-   "sermon": "En la casa del Padre hay paz",
-   "titulo": "Una fortaleza no se remodela, se derriba"
   }
  ],
- "privados": [
-  "TwjqPWqqpNg"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2027-01-15",
