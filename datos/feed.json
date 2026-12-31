@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:50",
+ "generado": "2026-12-31T20:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1527,6 +1527,14 @@
    "titulo": "El Cordero que ya lo hizo todo"
   },
   {
+   "video_id": "StmXhZUyYUg",
+   "fecha": "2025-12-14",
+   "publicado": "2026-12-31",
+   "predicador": "Carlos Campos",
+   "sermon": "La sombra y la sustancia",
+   "titulo": "Abraham no tenía Biblia, y obedeció"
+  },
+  {
    "video_id": "M9e8o5C9WvM",
    "fecha": "2026-02-01",
    "publicado": "2026-12-30",
@@ -1989,19 +1997,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Jesucristo, el arquitecto perfecto",
    "titulo": "La unidad no se fuerza"
-  },
-  {
-   "video_id": "fzGExcsNWU0",
-   "fecha": "2025-10-12",
-   "publicado": "2026-11-23",
-   "predicador": "Carlos Campos",
-   "sermon": "Firmes en la libertad que sirve en amor",
-   "titulo": "Un yugo lo llevan dos"
   }
  ],
- "privados": [
-  "StmXhZUyYUg"
- ],
+ "privados": [],
  "agenda": [
   {
    "fecha": "2027-01-15",
