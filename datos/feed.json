@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T20:50",
+ "generado": "2026-12-31T22:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -2009,6 +2009,12 @@
  ],
  "diario": [
   {
+   "fecha": "2026-12-31",
+   "texto": "31 de diciembre · Gracias por este año. Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios. Salmo 103:2",
+   "id": "20261231-1715-IBIL_IG_9x16_PAL_2026-12-31_Nochevieja_v01",
+   "imagen": "/img/diario/20261231-1715-ibil-ig-9x16-pal-2026-12-31-nochevieja-v01.webp"
+  },
+  {
    "fecha": "2026-12-29",
    "texto": "Domingo 3 de enero, 11.30: primer culto del año. Esta semana no hay discipulado ni Escuela Bíblica. El discipulado vuelve el miércoles 13 a las 19.00 y la Escuela Bíblica, el domingo 17 a las 10.15. C/ Ronda de los Cuarteles 32, bajo, Logroño.",
    "id": "20261229-1650-IBIL_HIST_9x16_2026-12-29_Semana_v02",
@@ -2541,12 +2547,6 @@
    "texto": "¿Dudas?. Escríbenos. WhatsApp 624 09 86 80 C/ Ronda de los Cuarteles 32 bajo, Logroño",
    "id": "20261011-1721-IBIL_IG_9x16_INV_fijo_Primera-visita-6_v01",
    "imagen": "/img/diario/20261011-1721-ibil-ig-9x16-inv-fijo-primera-visita-6-v01.webp"
-  },
-  {
-   "fecha": "2026-10-10",
-   "texto": "10 de octubre · Día Mundial de la Salud Mental. Si estás cansado por dentro, no estás solo. Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar. Mateo 11:28. Habla con alguien de confianza o con un profesional. Línea 024, gratis, las 24 h.",
-   "id": "20261010-1720-IBIL_IG_9x16_EVA_2026-10-10_Dia-Salud-Mental_v01",
-   "imagen": "/img/diario/20261010-1720-ibil-ig-9x16-eva-2026-10-10-dia-salud-mental-v.webp"
   }
  ]
 }
