@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T00:50",
+ "generado": "2026-12-31T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1519,6 +1519,14 @@
  ],
  "shorts": [
   {
+   "video_id": "NI0tFt2cZmE",
+   "fecha": "2025-12-21",
+   "publicado": "2026-12-31",
+   "predicador": "Carlos Campos",
+   "sermon": "Toda la Escritura habla de Cristo",
+   "titulo": "El Cordero que ya lo hizo todo"
+  },
+  {
    "video_id": "M9e8o5C9WvM",
    "fecha": "2026-02-01",
    "publicado": "2026-12-30",
@@ -1989,18 +1997,9 @@
    "predicador": "Carlos Campos",
    "sermon": "Firmes en la libertad que sirve en amor",
    "titulo": "Un yugo lo llevan dos"
-  },
-  {
-   "video_id": "Yi2DFYxy8hM",
-   "fecha": "2025-11-09",
-   "publicado": "2026-11-22",
-   "predicador": "Carlos Campos",
-   "sermon": "Convicción, confesión y comunión",
-   "titulo": "El espejo de la Biblia"
   }
  ],
  "privados": [
-  "NI0tFt2cZmE",
   "StmXhZUyYUg"
  ],
  "agenda": [
