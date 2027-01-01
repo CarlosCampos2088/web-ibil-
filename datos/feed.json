@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:50",
+ "generado": "2027-01-01T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1519,6 +1519,14 @@
  ],
  "shorts": [
   {
+   "video_id": "SDkYisFQiHc",
+   "fecha": "2025-11-30",
+   "publicado": "2027-01-01",
+   "predicador": "Carlos Lamus",
+   "sermon": "Jesús, nuestro tabernáculo",
+   "titulo": "Las aves madrugan para alabar a Dios"
+  },
+  {
    "video_id": "NI0tFt2cZmE",
    "fecha": "2025-12-21",
    "publicado": "2026-12-31",
@@ -1989,19 +1997,10 @@
    "predicador": "Felipe A.",
    "sermon": "Sea Dios veraz",
    "titulo": "La verdad es una medida"
-  },
-  {
-   "video_id": "tWBsKxP0Lcg",
-   "fecha": "2025-10-19",
-   "publicado": "2026-11-23",
-   "predicador": "Carlos Campos",
-   "sermon": "Jesucristo, el arquitecto perfecto",
-   "titulo": "La unidad no se fuerza"
   }
  ],
  "privados": [
-  "0sI5TLzMYyE",
-  "SDkYisFQiHc"
+  "0sI5TLzMYyE"
  ],
  "agenda": [
   {
