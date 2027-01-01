@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T20:50",
+ "generado": "2027-01-01T22:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -2009,6 +2009,12 @@
  ],
  "diario": [
   {
+   "fecha": "2027-01-01",
+   "texto": "Feliz 2027. Nuevas son cada mañana; grande es tu fidelidad. Lamentaciones 3:23",
+   "id": "20270101-1715-IBIL_IG_9x16_PAL_2027-01-01_Ano-Nuevo_v01",
+   "imagen": "/img/diario/20270101-1715-ibil-ig-9x16-pal-2027-01-01-ano-nuevo-v01.webp"
+  },
+  {
    "fecha": "2026-12-31",
    "texto": "31 de diciembre · Gracias por este año. Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios. Salmo 103:2",
    "id": "20261231-1715-IBIL_IG_9x16_PAL_2026-12-31_Nochevieja_v01",
@@ -2541,12 +2547,6 @@
    "texto": "¿Y los niños?. Tienen su clase. A las 12:00, adaptada a su edad, mientras los adultos siguen en el culto.",
    "id": "20261011-1720-IBIL_IG_9x16_INV_fijo_Primera-visita-5_v01",
    "imagen": "/img/diario/20261011-1720-ibil-ig-9x16-inv-fijo-primera-visita-5-v01.webp"
-  },
-  {
-   "fecha": "2026-10-11",
-   "texto": "¿Dudas?. Escríbenos. WhatsApp 624 09 86 80 C/ Ronda de los Cuarteles 32 bajo, Logroño",
-   "id": "20261011-1721-IBIL_IG_9x16_INV_fijo_Primera-visita-6_v01",
-   "imagen": "/img/diario/20261011-1721-ibil-ig-9x16-inv-fijo-primera-visita-6-v01.webp"
   }
  ]
 }
