@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T00:50",
+ "generado": "2027-01-02T13:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -1519,6 +1519,14 @@
  ],
  "shorts": [
   {
+   "video_id": "o-iy3LTBs-Q",
+   "fecha": "2025-11-09",
+   "publicado": "2027-01-02",
+   "predicador": "Carlos Campos",
+   "sermon": "Convicción, confesión y comunión",
+   "titulo": "Hermano, lo siento"
+  },
+  {
    "video_id": "SDkYisFQiHc",
    "fecha": "2025-11-30",
    "publicado": "2027-01-01",
@@ -1989,19 +1997,10 @@
    "predicador": "Carlos Campos",
    "sermon": "Persiste en lo que has aprendido",
    "titulo": "La Biblia debajo del brazo"
-  },
-  {
-   "video_id": "TL4aZZ2GsOo",
-   "fecha": "2025-10-05",
-   "publicado": "2026-11-24",
-   "predicador": "Dr. Julio Díaz",
-   "sermon": "Defensa de la esperanza",
-   "titulo": "No hace falta un discurso teológico"
   }
  ],
  "privados": [
-  "HNeoFOO4Rfc",
-  "o-iy3LTBs-Q"
+  "HNeoFOO4Rfc"
  ],
  "agenda": [
   {
