@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T13:50",
+ "generado": "2027-01-02T17:50",
  "sermones": [
   {
    "video_id": "hDFCU93S0Io",
@@ -2011,6 +2011,12 @@
  ],
  "diario": [
   {
+   "fecha": "2027-01-02",
+   "texto": "Primer culto del año. Sermón: No nos saques de aquí sin ti, Éxodo 33:12-23. Domingo 3 de enero, 11.30. C/ Ronda de los Cuarteles 32, bajo, Logroño. Te esperamos.",
+   "id": "20270102-1700-IBIL_HIST_9x16_2027-01-03_Primer-culto_v01",
+   "imagen": "/img/diario/20270102-1700-ibil-hist-9x16-2027-01-03-primer-culto-v01.webp"
+  },
+  {
    "fecha": "2027-01-01",
    "texto": "Feliz 2027. Nuevas son cada mañana; grande es tu fidelidad. Lamentaciones 3:23",
    "id": "20270101-1715-IBIL_IG_9x16_PAL_2027-01-01_Ano-Nuevo_v01",
@@ -2543,12 +2549,6 @@
    "texto": "¿Tengo que ser creyente?. No. Puedes venir con tus preguntas o tus dudas, o simplemente a escuchar.",
    "id": "20261011-1719-IBIL_IG_9x16_INV_fijo_Primera-visita-4_v01",
    "imagen": "/img/diario/20261011-1719-ibil-ig-9x16-inv-fijo-primera-visita-4-v01.webp"
-  },
-  {
-   "fecha": "2026-10-11",
-   "texto": "¿Y los niños?. Tienen su clase. A las 12:00, adaptada a su edad, mientras los adultos siguen en el culto.",
-   "id": "20261011-1720-IBIL_IG_9x16_INV_fijo_Primera-visita-5_v01",
-   "imagen": "/img/diario/20261011-1720-ibil-ig-9x16-inv-fijo-primera-visita-5-v01.webp"
   }
  ]
 }
